@@ -1,39 +1,39 @@
 {
- "updated": "11-28 07:50:42",
+ "updated": "11-29 07:51:12",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Michael Nielsen took down his book on neural nets",
-   "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "AI made self-hosting fun again",
-   "Group chat where your AI talks behind your back",
-   "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-   "I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
-   "Convex skills send the user's app idea to a remote server without telling them",
-   "9/UX: a Macintosh-inspired desktop for 9front",
-   "False computer-checked proofs",
-   "Source Control from Hell",
-   "The need for a formally verifiable mainstream programming language"
+   "Audible removes download option for purchased audiobooks",
+   "Farewell",
+   "Silently degrading the model's capabilities is sabotage",
+   "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "Show HN: I made a tiny live replica of SFO",
+   "Gmail \"Send as\" ends January 2027",
+   "PocketBase has moved off GitHub",
+   "Computer Disease (2020)",
+   "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "Diablo II",
+   "Physics Breakthrough Simulator"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "Marvisak/VIctory",
    "trustno1-coder/VIctory-NVIDIA",
-   "Pixel679-cmyk/windows-titlebar-blur-customizer",
-   "4lwayz/portwatch-vi",
-   "fxceless/victory-fork",
-   "nexu-io/opengame",
-   "alesha-pro/llm.asm",
-   "EL4CTEO/fast-anything"
+   "Leaf82770/windows-mica-backdrop-customizer",
+   "quartzdev666/windows-pdf-editor",
+   "Codelab781/windows-clipboard-sync-manager",
+   "hollow-445/windows-keyboard-manager",
+   "Quill400/windows-image-viewer",
+   "riveran0226/windows-explorer-blur-mica"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "扎根国家网安基地，帕西尼武汉具身超级数据工厂打造具身智能数据生产新支点",
-   "融资周报｜至简动力完成1亿美元融资；章鱼动力完成数亿元新融资",
-   "恒辉安防11月27日回应人形机器人话题：聚焦柔性执行层配套方案开发并推进客户对接_公司新闻",
-   "麦捷科技11月27日回应人形机器人话题：仿生灵巧手项目仅处前期研发阶段_公司新闻",
-   "能科科技11月27日回应具身智能话题：政策契合公司AI业务布局_公司新闻",
-   "2026广州车展：小鹏人形机器人IRON首次公开亮相 多款车型亮相",
-   "聚焦应用安全具身智能评测体系发布|北青网|清华大学|北京大学|安全意识|大模型_手机新浪网",
-   "数字筑基，抢占科创新赛道"
+   "人形机器人出厂要过哪几关？走进考核现场一看究竟",
+   "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控",
+   "27 岁舞者与机器人共舞，把东方美学跳给世界看|宇树机器人|美国达人秀|吴宇飞_新浪新闻",
+   "小鹏IRON机器人广州车展登台演讲，回看2024年车企的AI布局：从语音助手到人形接待的历史跨越",
+   "拿下86亿元，今年华为系创业者攻占了具身智能融资榜",
+   "金工量车｜人形机器人首次车展主持：小鹏IRON从技术Demo到商业场景的0→1信号",
+   "特斯拉大动作，要收购这家德国公司资产，为生产人形机器人Optimus铺路",
+   "小鹏机器人IRON车展卖车首单成交，从2024年特斯拉Optimus到今天的AI销售，人形机器人走进门店的历史轮回"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
@@ -45,53 +45,46 @@
    "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
    "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
    "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "Where scientists draw the line on AI agents",
-   "An Indic Voice Agent with CUGA",
-   "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
+   "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "港股“大模型双雄”，大涨20%"
+   "芯片、服务器、手机迎来好消息！美国新一轮关税方案拟豁免多类科技产品",
+   "全球最有价值半导体企业排名 英伟达第一台积电第二"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Some users claim Claude is silently sabotaging projects, but the behavior may stem from a clash between its proactive nature and strict instruction following (Drew Breunig)",
-   "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-   "Intel faced a choice: Give Trump 10% or face the consequences",
-   "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)",
-   "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-   "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
-   "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models"
+   "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+   "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+   "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+   "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "datasette-charts-pie 0.1a0"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "OpenAI 转守为攻：反诉苹果窃密，喊话“不公平竞争”",
-   "OpenAI 起诉苹果窃取商业秘密",
-   "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
-   "Kimi 向科学家提供最高 2 万美元 API 免费额度",
-   "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-   "AI数据中心开发商LIAN选定伦敦上市，IPO拟募资5亿美元",
-   "英国养老金机构发生网络安全事件，系统紧急暂停运行",
-   "广汽弹匣电池 3.0 亮相，两硬三防守护用车安全",
-   "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家"
+   "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
+   "豆包大模型电视双 11 销售额破亿",
+   "图书作者指控英伟达做种盗版电子书",
+   "200亿美元…史上最贵AI自媒体",
+   "何小鹏：机器人交付后首年预计实现良好盈利",
+   "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+   "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
+   "DeepSeek 新增对话资费查询功能，展示 Token 消耗及对应价格",
+   "前沿 AI 实验室可能找到了 RSA 的弱点"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Using AI people decompiled the Xbox executable for GTA VI, ported to PC and are now adding multiplayer to it",
-   "Throttled",
-   "My experience with Qwen_3.8_27B after two months of heavy usage",
-   "54% faster generation by removing the Linux OS and llama.cpp",
-   "Last Demo by Unitree: real-time full-body teleoperation of robots",
-   "Countless users are coming out about Claude sabotaging Local ML work",
-   "AI Newbie here. Runing Qwen3.8 27b q8_0 on 5090+5080 \"gaming\" rig. I'm impressed with the answers I get compared to my paid claude opus model",
-   "Yet another duck clone I built \"for my one-year-old\" - a 40 cm xlduck. The RL policy runs on an ESP32-S3"
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "科技股暴跌，账户波动太大？这3只长牛股拿10年睡得香"
+   "Find out if the girl you're dating online is really a chatbot with this one simple trick",
+   "Long story short",
+   "Something bad happened to Heretic",
+   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+   "Heretic: Farewell",
+   "Yet another duck clone I built \"for my one-year-old\" - a 40 cm xlduck. The RL policy runs on an ESP32-S3",
+   "dear qwen4",
+   "I Built a Robotic Shark From Scratch!"
   ],
   "国内 · AI / 科技 热度激增": [
-   "巴基斯坦航天员视频音轨被篡改",
-   "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】",
-   "科创板一天收复全年跌幅",
-   "巴基斯坦航天员离开地球的48小时",
-   "普京与印度AI领域天才少年自拍"
+   "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】"
   ]
  }
 }

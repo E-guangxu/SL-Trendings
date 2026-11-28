@@ -1,117 +1,110 @@
-# AI · 科技前沿 · 2026-11-28
+# AI · 科技前沿 · 2026-11-29
 
 > 范围：AI（主） / 科技（辅）｜只收 AI / 科技，无关话题已滤除；各段按热度涨速排序。
 
 ## Hacker News（海外科技圈 · 按 分/小时）
 
-1. [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) · 77分/h · 331 分 · 4h · 216 评论
-2. [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform) · 51分/h · 211 分 · 4h · 117 评论
-3. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) · 48分/h · 389 分 · 8h · 199 评论
-4. [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · 42分/h · 1094 分 · 26h · 502 评论
-5. [Group chat where your AI talks behind your back](https://construct22.com/) · 40分/h · 678 分 · 17h · 281 评论
-6. [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/) · 36分/h · 318 分 · 9h · 110 评论
-7. [I am scared: Careless People – Sarah Wynn-Williams on living under a gag order](https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours) · 35分/h · 121 分 · 3h · 44 评论
-8. [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) · 35分/h · 205 分 · 6h · 59 评论
-9. [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/) · 21分/h · 42 分 · 2h · 9 评论
-10. [False computer-checked proofs](https://cr.yp.to/proofs/falseccp.html) · 20分/h · 171 分 · 8h · 75 评论
-11. [Source Control from Hell](https://frantic.im/git/) · 19分/h · 32 分 · 2h · 17 评论
-12. [The need for a formally verifiable mainstream programming language](https://blainehansen.me/post/mainstream-verifiable-language/) · 17分/h · 307 分 · 18h · 297 评论
+1. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) · 83分/h · 993 分 · 12h · 405 评论
+2. [Farewell](https://github.com/p-e-w/heretic/issues/601) · 82分/h · 989 分 · 12h · 401 评论
+3. [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · 71分/h · 560 分 · 8h · 215 评论
+4. [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · 67分/h · 885 分 · 13h · 332 评论
+5. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) · 60分/h · 210 分 · 4h · 88 评论
+6. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) · 56分/h · 209 分 · 4h · 150 评论
+7. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) · 42分/h · 68 分 · 2h · 30 评论
+8. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) · 27分/h · 178 分 · 7h · 66 评论
+9. [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) · 24分/h · 140 分 · 6h · 77 评论
+10. [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · 21分/h · 247 分 · 12h · 80 评论
+11. [Diablo II](https://www.filfre.net/2026/11/diablo-ii/) · 17分/h · 235 分 · 14h · 90 评论
+12. [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough) · 16分/h · 145 分 · 9h · 58 评论
 
 ## GitHub 热榜（近 7 天新项目 · 按 ★/天）
 
-1. [Marvisak/VIctory](https://github.com/Marvisak/VIctory) · An attempt at running GTA VI on PC · 1.4万★ · 3379★/天 · 4天 · Rust
-2. [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) · VIctory (Xbox Series compatibility layer) tuned for NVIDIA R… · 3105★ · 1544★/天 · 2天 · Rust
-3. [Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) · Customize Windows 10 and 11 title bar effects with Aero, Acr… · 1505★ · 1369★/天 · 26h · C++
-4. [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) · Does GTA VI run on PC yet? A live tracker of community recom… · 6722★ · 1116★/天 · 6天 · JavaScript
-5. [fxceless/victory-fork](https://github.com/fxceless/victory-fork) · Work-in-progress fork of VIctory: getting an Xbox Series tit… · 3357★ · 1036★/天 · 3天 · Rust
-6. [nexu-io/opengame](https://github.com/nexu-io/opengame) · The Super Game Agent — the Unity & Unreal for AI agents, wit… · 2225★ · 872★/天 · 3天 · TypeScript
-7. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB)… · 2193★ · 818★/天 · 3天 · Assembly
-8. [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) · Don't rewrite it in Rust. Rewrite the 5% that's slow: profil… · 4460★ · 699★/天 · 6天 · Rust
+1. [Marvisak/VIctory](https://github.com/Marvisak/VIctory) · An attempt at running GTA VI on PC · 1.4万★ · 2786★/天 · 5天 · Rust
+2. [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) · VIctory (Xbox Series compatibility layer) tuned for NVIDIA R… · 6869★ · 2282★/天 · 3天 · Rust
+3. [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) · Free Windows 11 desktop app to customize Mica, Acrylic, and… · 1800★ · 1332★/天 · 32h · C#
+4. [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) · Free open-source Windows PDF editor to merge, split, rotate,… · 1772★ · 1301★/天 · 33h · Python
+5. [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) · Free open-source clipboard manager for Windows with cross-de… · 1725★ · 1280★/天 · 32h · C#
+6. [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) · Free open-source keyboard remapping software for Windows wit… · 1664★ · 1226★/天 · 33h · Haskell
+7. [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) · Fast, free Windows image viewer with photo browsing, editing… · 1620★ · 1206★/天 · 32h · C++
+8. [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) · Free Windows 10 & 11 Explorer customization tool for Acrylic… · 1559★ · 1153★/天 · 32h · C++
 
 ## 具身智能 · 人形机器人
 
 ### 动态（近 24 小时）
 
-1. [扎根国家网安基地，帕西尼武汉具身超级数据工厂打造具身智能数据生产新支点](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Bbi0zR2ZrcUlWQzN1MjNSeGpOTVV3MW1Xby1tclcyS2J5d0ZKQmpza1RMUHo0M1NTYnJxWXZETlNZVk0xY1pMN3VSb0d1d1hac1l4VzE4NnZOekE?oc=5) · 2 家转载 · 11 小时前
-2. [融资周报｜至简动力完成1亿美元融资；章鱼动力完成数亿元新融资](https://news.google.com/rss/articles/CBMijgJBVV95cUxQRG5FSkE2Tlozazg0Zk5MTUh5YjFlc2JYMkRLblloR01HRkR5OXB3NkloeE5kcGtZYkpzcHFGeDU4clY3bnFjLXNabFZER2QwczJOYTlvNld6bE5tMEJ3N0Fnb3gwUHVoekVZRmwtdFlvWVlYVXd0czhKSzNRWm12X25Yb1JnVEJPWlZVMjhvRWhtdUwzSGpxRHNmWHBUNkZubDcxTFlEMS0zM1ZtdDRvX3lFbnlSZmF6Y0w1QVVKTnlBcnFHZm5VTEY1eUU2c1FzTlZiSkFEWUhhLUp2OWxkMmVraVd4d19nVnU1aEtlQ01nNWlrTnJYWWFtWE1pSWhDdm95aHRxWnU3M2hGSkE?oc=5) · 21 分钟前
-3. [恒辉安防11月27日回应人形机器人话题：聚焦柔性执行层配套方案开发并推进客户对接_公司新闻](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WGhaWXcxTi00ZlZyMWNNOW1FaWV6RXNySFFHV2pEU2w0Y2FHLVVfWXZ4RVNrcHBpMDhPZGFpaDNsLWwzN0l4eUNVUVlHSEJkTzJ4X3o2enlvMXNxSkRmRXpR?oc=5) · 35 分钟前
-4. [麦捷科技11月27日回应人形机器人话题：仿生灵巧手项目仅处前期研发阶段_公司新闻](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CYjU5cHlJS2E4dlhVTi1xYTl0Y2ZGTXdXdlRUWXVxSzFPZnJJSll0eEtVX3lNTXZGekFVdnBuVDdkbTVQSzBaaG5ZdEQwb1J4eDM3alJXQjV5ZkFkaUwwR05B?oc=5) · 37 分钟前
-5. [能科科技11月27日回应具身智能话题：政策契合公司AI业务布局_公司新闻](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tSV9RVlJNUEJvejJGTk9oOUdyeFczX2xCelExQzRSY1NLZzVVRmV3M3ZONWxXZncwMEE4REZDVDk5NHJacGFBdmlDN2FseHBQR215bWNzSlNreUIzblZoVG5B?oc=5) · 43 分钟前
-6. [2026广州车展：小鹏人形机器人IRON首次公开亮相 多款车型亮相](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNVBzaXF3NDJmb1JmTjJzT29HZXk5aVlqVWgtMlROQzJLVUpNQXJqRDlmcmxSbjYzc29YU0R4bjNEMmN5TERSaW10QkZyOXl0YXBwa3J5a1o5bDNLM3FEcg?oc=5) · 59 分钟前
-7. [聚焦应用安全具身智能评测体系发布|北青网|清华大学|北京大学|安全意识|大模型_手机新浪网](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXVZQUVXZGxGVUpLMWRkdWF5TVYwU2J3MzZULVRPTk5YMVBKSGgtejUyczlFME4zMUhxNmM0dFZ2eUdETGhIQnB0RHRzM0Z4V2hjQnpoY3B5U2txYWx6eXJOMFJQaFVXZUdFM1FjOXhyWFVINTc3V2VwVzVGZWJ5RlFCTVp4VDBZaGo5aWhEZndFTzFPYUhfTVVQaURNUTJhamdYeS1qRQ?oc=5) · 1 小时前
-8. [数字筑基，抢占科创新赛道](https://news.google.com/rss/articles/CBMieEFVX3lxTE4wVDFMQWZpOWk0djh2SU9yd3hETWFNMVVJUkcwQzhPNTdWci1IV2JMNE5wSTVfLUdmcEFCLVFISjNEWHJlNFVBUG9SSkFFa0Nwb0piZFMxck5HREo3Mzgza291VU5kR3dnUUwzYTkzT3NYSnBSeXVYeg?oc=5) · 2 小时前
+1. [人形机器人出厂要过哪几关？走进考核现场一看究竟](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyZlBfaTRneHNkdUlhbUNfTENGR3VGdlc5eW14LU5YYjhOMWN2dU1wOG84VzRsSmJqaHd2Nlh6Sk1IWlp1Z3FsNEQxQnIyd1FNRjByOHpTQWVpTUZRX0E?oc=5) · 2 家转载 · 10 小时前
+2. [特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控](https://news.google.com/rss/articles/CBMicEFVX3lxTE55bVBJOXBzSFNLb2dCcDB0Y1FKaENoQzk0Q2FFdDhLUm8zaG5laUdBWExKb0ZnR3VSYzVjSTMxMHFfQ0ozUFNmWHQ3RFcwcXkxR3pJZUpOQUtOdDRjc2VwQWtYZGJRNzAwZEN5ZUdDem4?oc=5) · 23 分钟前
+3. [27 岁舞者与机器人共舞，把东方美学跳给世界看|宇树机器人|美国达人秀|吴宇飞_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IVldEcTE0WFVrc0dSd3dTZUhHdGYyVGg2MGc3cjQ0aTktNnlKR01qcXUzNTZxTzBEZVVMaThaaXEzbTQ0eTJGbDc4VXlKQlBpcGtLMzFqM3A1Smw2aXZGUndkOA?oc=5) · 23 分钟前
+4. [小鹏IRON机器人广州车展登台演讲，回看2024年车企的AI布局：从语音助手到人形接待的历史跨越](https://news.google.com/rss/articles/CBMiXEFVX3lxTE54dExWcGxsN2QzWFYxdWlIMDFXdURtTnNuMy1LMjE4elZpMWhNMFZZNlk0bFV2UEhoWDhVcDFNektQLXZBbEZFZjQxS25KbTVQQnF6dVpjaVJuX2tV?oc=5) · 58 分钟前
+5. [拿下86亿元，今年华为系创业者攻占了具身智能融资榜](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0eFVZWjlEWGFwem1IWGxvQUFJTGZXR0JyT2dHR0hPd0Uwb05lSEc1bkpqLWhIa3ZnUzZWb0Zna2RMdXJiR1pyaV8xMWtJdw?oc=5) · 4 小时前
+6. [金工量车｜人形机器人首次车展主持：小鹏IRON从技术Demo到商业场景的0→1信号](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1La1dkTE1KajVyT2lNNG4yaGR1SGZwWlFpUWtRN0FWY2FSeElBakdTUXJVRTZPWVB6MFp4Rk5WdDEyMlpwaWdYYmNNUk9PMFRNall1ZU93MDA?oc=5) · 4 小时前
+7. [特斯拉大动作，要收购这家德国公司资产，为生产人形机器人Optimus铺路](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZUUtSkgxSVBiUkRWa1haT01VTmxVY1JBX1ZpTXhDbUVJOVluNWxtczhFRmMyTGdFSXlpS3lFY3NYRnVYT0g3NmxJaTVHaHF2YlVYVGxHSHd2aXhyR0UwdHNFMA?oc=5) · 5 小时前
+8. [小鹏机器人IRON车展卖车首单成交，从2024年特斯拉Optimus到今天的AI销售，人形机器人走进门店的历史轮回](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LcGdmSXlORk8xQVlSYzdBVFIxdnVtSTM2dVNmUnNoOHBzRlgta2lJVVZ2RmhONjVnc0hsSUlmV0prYUNIWFlyb1N2TWxxUmw2NXh5NURSQl84VWpF?oc=5) · 5 小时前
 
 ### arXiv 机器人新论文（cs.RO）
 
-1. [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936v1) · 2 天前
-2. [MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References](https://arxiv.org/abs/2611.34932v1) · 2 天前
-3. [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/abs/2611.34925v1) · 2 天前
-4. [Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation](https://arxiv.org/abs/2611.34915v1) · 2 天前
+1. [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936v1) · 3 天前
+2. [MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References](https://arxiv.org/abs/2611.34932v1) · 3 天前
+3. [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/abs/2611.34925v1) · 3 天前
+4. [Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation](https://arxiv.org/abs/2611.34915v1) · 3 天前
 
 ## 实验室动态（近 72 小时）
 
-1. [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) · Hugging Face · 24 小时前
-2. [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) · Hugging Face · 2 天前
-3. [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) · Hugging Face · 2 天前
-4. [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms) · Hugging Face · 2 天前
-5. [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents) · Hugging Face · 2 天前
-6. [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga) · Hugging Face · 3 天前
-7. [Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000](https://huggingface.co/blog/inkling-2-mini-inference-hillclimb) · Hugging Face · 3 天前
+1. [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) · Hugging Face · 2 天前
+2. [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) · Hugging Face · 3 天前
+3. [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) · Hugging Face · 3 天前
+4. [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms) · Hugging Face · 3 天前
 
 ## 前沿资讯（近 24 小时）
 
-渠道：Google News · Techmeme · The Decoder · Ars Technica · IT之家 · Readhub · 雷锋网 · Solidot · 量子位 · 36氪
+渠道：Google News · Techmeme · TechCrunch · The Verge · The Decoder · Simon Willison · IT之家 · Readhub · Solidot · 量子位 · 36氪 · 雷锋网
 
 ### 多源印证（多家同时报道）
 
-1. [港股“大模型双雄”，大涨20%](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSThyeGZ0VTdEbnlvcE5zcGswVXh0X2tKeWgyQkM3WFJkc1JqS283dk9jb1lTVURkZ3l3c05GdWVmRmJSYnBvOXNWd2dLRGhOQ0J6QWlVZVJxMVJabVJ1RjlWeWlXbXhoekJETjJ4ZkZzREV0REVQT2tQUmp1WUJRUkdCS0NkbWtwRW81LXhvZw?oc=5) · 2 家转载 · 17 小时前
+1. [芯片、服务器、手机迎来好消息！美国新一轮关税方案拟豁免多类科技产品](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhd3lqOU9NTENyVDZKT3pVNndmVDJzSEJQWWFaam5mZGN5RlNiR1hwczBqTE4xZFkwU0VhS01CaS1SZng3ckJvVnJmMmZrc1doRVJoWVZ1NHM?oc=5) · 2 家转载 · 9 小时前
+2. [全球最有价值半导体企业排名 英伟达第一台积电第二](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuMFh2RjRuODJjeXh5b2VVMHJ3TkZlUnNPZ3hFMGU0WDI0OHl1ejB2UUxFQkJETUM2eEpfTmMzY1ZGSXpkcDEtR1VrNWNKaGZWSlloSG9DRkZhc2dXLVEyVmhIMA?oc=5) · 2 家转载 · 16 小时前
 
 ### 海外媒体
 
-1. [Some users claim Claude is silently sabotaging projects, but the behavior may stem from a clash between its proactive nature and strict instruction following (Drew Breunig)](https://www.techmeme.com/261127/p14#a261127p14) · 2 小时前 · Techmeme
-2. [OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers](https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/) · 4 小时前 · The Decoder
-3. [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/) · 12 小时前 · Ars Technica
-4. [Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)](https://www.techmeme.com/261127/p13#a261127p13) · 4 小时前 · Techmeme
-5. [Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports](https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/) · 5 小时前 · The Decoder
-6. [OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and "coercing and threatening" suppliers that work with both (Financial Times)](https://www.techmeme.com/261127/p12#a261127p12) · 5 小时前 · Techmeme
-7. [Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models](https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/) · 7 小时前 · The Decoder
+1. [Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)](https://www.techmeme.com/261128/p10#a261128p10) · 3 小时前 · Techmeme
+2. [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) · 3 小时前 · TechCrunch
+3. [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) · 5 小时前 · The Verge
+4. [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/) · 5 小时前 · The Decoder
+5. [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) · 6 小时前 · Simon Willison
+6. [Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)](https://www.techmeme.com/261128/p9#a261128p9) · 4 小时前 · Techmeme
+7. [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) · 6 小时前 · TechCrunch
+8. [Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"](https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/) · 9 小时前 · The Decoder
+9. [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) · 17 小时前 · Simon Willison
 
 ### 国内媒体
 
-1. [OpenAI 转守为攻：反诉苹果窃密，喊话“不公平竞争”](https://www.ithome.com/1/033/780.htm) · 37 分钟前 · IT之家
-2. [OpenAI 起诉苹果窃取商业秘密](https://readhub.cn/topic/8yPKHvylsvk) · 5 小时前 · Readhub
-3. [独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资](https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html) · 5 小时前 · 雷锋网
-4. [Kimi 向科学家提供最高 2 万美元 API 免费额度](https://www.solidot.org/story?sid=86015) · 8 小时前 · Solidot
-5. [人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了](https://www.qbitai.com/2026/11/513352.html) · 10 小时前 · 量子位
-6. [AI数据中心开发商LIAN选定伦敦上市，IPO拟募资5亿美元](https://36kr.com/newsflashes/4087980989577607?f=rss) · 11 小时前 · 36氪
-7. [英国养老金机构发生网络安全事件，系统紧急暂停运行](https://www.ithome.com/1/033/779.htm) · 43 分钟前 · IT之家
-8. [广汽弹匣电池 3.0 亮相，两硬三防守护用车安全](https://readhub.cn/topic/8yPAHfC1io1) · 7 小时前 · Readhub
-9. [美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家](https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html) · 13 小时前 · 雷锋网
+1. [美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人](https://www.ithome.com/1/034/038.htm) · 3 分钟前 · IT之家
+2. [豆包大模型电视双 11 销售额破亿](https://readhub.cn/topic/8yOZD8VZY9X) · 4 小时前 · Readhub
+3. [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020) · 8 小时前 · Solidot
+4. [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html) · 9 小时前 · 量子位
+5. [何小鹏：机器人交付后首年预计实现良好盈利](https://36kr.com/newsflashes/4089097945250439?f=rss) · 14 小时前 · 36氪
+6. [双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程](https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html) · 21 小时前 · 雷锋网
+7. [特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录](https://www.ithome.com/1/034/037.htm) · 13 分钟前 · IT之家
+8. [DeepSeek 新增对话资费查询功能，展示 Token 消耗及对应价格](https://readhub.cn/topic/8yPFdwssUOD) · 5 小时前 · Readhub
+9. [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019) · 9 小时前 · Solidot
 
 ## Reddit 热帖（近 36 小时 · 按分数）
 
-1. [Using AI people decompiled the Xbox executable for GTA VI, ported to PC and are now adding multiplayer to it](https://www.reddit.com/comments/1y6eujl) · 2989 分 · 670 评论 · r/singularity
-2. [Throttled](https://www.reddit.com/comments/1y690bx) · 2206 分 · 233 评论 · r/singularity
-3. [My experience with Qwen_3.8_27B after two months of heavy usage](https://www.reddit.com/comments/1y6evzy) · 291 分 · 181 评论 · r/LocalLLaMA
-4. [54% faster generation by removing the Linux OS and llama.cpp](https://www.reddit.com/comments/1y6yfrt) · 286 分 · 107 评论 · r/LocalLLaMA
-5. [Last Demo by Unitree: real-time full-body teleoperation of robots](https://www.reddit.com/comments/1y6qolr) · 249 分 · 40 评论 · r/robotics
-6. [Countless users are coming out about Claude sabotaging Local ML work](https://www.reddit.com/comments/1y6zsz6) · 139 分 · 22 评论 · r/LocalLLM
-7. [AI Newbie here. Runing Qwen3.8 27b q8_0 on 5090+5080 "gaming" rig. I'm impressed with the answers I get compared to my paid claude opus model](https://www.reddit.com/comments/1y6svll) · 114 分 · 100 评论 · r/LocalLLM
-8. [Yet another duck clone I built "for my one-year-old" - a 40 cm xlduck. The RL policy runs on an ESP32-S3](https://www.reddit.com/comments/1y6uswu) · 65 分 · 4 评论 · r/robotics
+1. [Find out if the girl you're dating online is really a chatbot with this one simple trick](https://www.reddit.com/comments/1y7dknw) · 3125 分 · 615 评论 · r/singularity
+2. [Long story short](https://www.reddit.com/comments/1y7iu38) · 1691 分 · 175 评论 · r/singularity
+3. [Something bad happened to Heretic](https://www.reddit.com/comments/1y7k1gb) · 1039 分 · 143 评论 · r/LocalLLaMA
+4. [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims](https://www.reddit.com/comments/1y7fupb) · 816 分 · 106 评论 · r/LocalLLaMA
+5. [Heretic: Farewell](https://www.reddit.com/comments/1y7p038) · 277 分 · 22 评论 · r/LocalLLM
+6. [Yet another duck clone I built "for my one-year-old" - a 40 cm xlduck. The RL policy runs on an ESP32-S3](https://www.reddit.com/comments/1y6uswu) · 141 分 · 15 评论 · r/robotics
+7. [dear qwen4](https://www.reddit.com/comments/1y7rn6j) · 86 分 · 45 评论 · r/LocalLLM
+8. [I Built a Robotic Shark From Scratch!](https://www.reddit.com/comments/1y6yg3k) · 79 分 · 11 评论 · r/robotics
 
 (分数来自归档接口，约滞后半天；新发的帖子在归档里还只有 1 分)
 
 ## YouTube（近 24 小时发布 · 按 播放/小时）
 
-1. [科技股暴跌，账户波动太大？这3只长牛股拿10年睡得香](https://youtu.be/tsMVNDMIVF4) · 580播放/h · 总 1159 播放 · 2h
-
-(近 7 小时内发布，按每小时播放量排序)
+(近 24 小时没有抓到新视频)
 
 ## 国内 · AI / 科技 热度激增
 
-本轮暂无上涨条目（观测不足 60 分钟，或热度持平/回落）。当前在榜 5 条：
-1. [巴基斯坦航天员视频音轨被篡改](https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E8%A7%86%E9%A2%91%E9%9F%B3%E8%BD%A8%E8%A2%AB%E7%AF%A1%E6%94%B9) · 抖音 · 热度 940万
-2. [我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】](https://www.bilibili.com/video/BV119yCzcEBd) · B站 · MARK__33 · 播放 96万
-3. [科创板一天收复全年跌幅](https://www.toutiao.com/trending/7711893978844758058/) · 头条 · 热度 266万
-4. [巴基斯坦航天员离开地球的48小时](https://www.toutiao.com/trending/7712847171246277170/) · 头条 · 热度 146万
-5. [普京与印度AI领域天才少年自拍](https://www.toutiao.com/trending/7712748822061125170/) · 头条 · 热度 36万
+1. [我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】](https://www.bilibili.com/video/BV119yCzcEBd) · B站 · +44.5万 / 24.0h（1.9万/h）
