@@ -1,39 +1,39 @@
 {
- "updated": "11-29 07:51:12",
+ "updated": "11-30 07:50:38",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Audible removes download option for purchased audiobooks",
-   "Farewell",
-   "Silently degrading the model's capabilities is sabotage",
-   "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "Show HN: I made a tiny live replica of SFO",
-   "Gmail \"Send as\" ends January 2027",
-   "PocketBase has moved off GitHub",
-   "Computer Disease (2020)",
-   "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "Diablo II",
-   "Physics Breakthrough Simulator"
+   "Why I can't sell you a €1 email inbox",
+   "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "Banned from Google?",
+   "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+   "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "If you want failover to work well, use it often",
+   "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "Your family should have a shared two-factor authentication code",
+   "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "Nearly 2B credentials exposed in a publicly accessible database",
+   "Attention Kmart shoppers – music played over the store PA"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "Marvisak/VIctory",
    "trustno1-coder/VIctory-NVIDIA",
+   "alesha-pro/llm.asm",
    "Leaf82770/windows-mica-backdrop-customizer",
+   "nexu-io/opengame",
+   "Reukix/Reloc",
    "quartzdev666/windows-pdf-editor",
-   "Codelab781/windows-clipboard-sync-manager",
-   "hollow-445/windows-keyboard-manager",
-   "Quill400/windows-image-viewer",
-   "riveran0226/windows-explorer-blur-mica"
+   "Codelab781/windows-clipboard-sync-manager"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "人形机器人出厂要过哪几关？走进考核现场一看究竟",
+   "优必选发布全新一代人形机器人Walker S3",
+   "人形机器人“上岗” 有了新国标",
+   "【国内动态】优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
+   "据报道，Samsung 人形机器人将亮相 CES",
+   "新浪网·",
+   "【大咖观点】何小鹏谈“IRON 人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲",
    "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控",
-   "27 岁舞者与机器人共舞，把东方美学跳给世界看|宇树机器人|美国达人秀|吴宇飞_新浪新闻",
-   "小鹏IRON机器人广州车展登台演讲，回看2024年车企的AI布局：从语音助手到人形接待的历史跨越",
-   "拿下86亿元，今年华为系创业者攻占了具身智能融资榜",
-   "金工量车｜人形机器人首次车展主持：小鹏IRON从技术Demo到商业场景的0→1信号",
-   "特斯拉大动作，要收购这家德国公司资产，为生产人形机器人Optimus铺路",
-   "小鹏机器人IRON车展卖车首单成交，从2024年特斯拉Optimus到今天的AI销售，人形机器人走进门店的历史轮回"
+   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
@@ -42,49 +42,48 @@
    "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation"
   ],
   "实验室动态（近 72 小时）": [
-   "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
-  ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "芯片、服务器、手机迎来好消息！美国新一轮关税方案拟豁免多类科技产品",
-   "全球最有价值半导体企业排名 英伟达第一台积电第二"
+   "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
-   "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-   "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
-   "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-   "datasette-charts-pie 0.1a0"
+   "sqlite-utils 4.2.2",
+   "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+   "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "Jensen Huang scheduled to testify before Congress this week",
+   "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+   "Whatever you do with AI, don’t use it to secretly record your dates",
+   "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+   "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
-   "豆包大模型电视双 11 销售额破亿",
-   "图书作者指控英伟达做种盗版电子书",
-   "200亿美元…史上最贵AI自媒体",
-   "何小鹏：机器人交付后首年预计实现良好盈利",
-   "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
-   "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
-   "DeepSeek 新增对话资费查询功能，展示 Token 消耗及对应价格",
-   "前沿 AI 实验室可能找到了 RSA 的弱点"
+   "特朗普：英伟达CEO黄仁勋将推出新芯片",
+   "IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛加入华为鸿图计划；张朝阳称庆幸搜狐没做大模型；重返中国《愤怒的小鸟》上架 App Store...",
+   "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
+   "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+   "Mercor计划布局亚洲市场，应对AI训练数据需求增长",
+   "Telegram 创始人 Pavel Durov 警告：黑客利用老旧 iOS 版本漏洞开展攻击行动，苹果 iPhone 用户应及时更新系统",
+   "月之暗面开发者关系负责人唐飞虎自曝离职",
+   "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+   "SpaceX和特斯拉接近合并，目前重点敲定换股比例"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Find out if the girl you're dating online is really a chatbot with this one simple trick",
-   "Long story short",
-   "Something bad happened to Heretic",
-   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
-   "Heretic: Farewell",
-   "Yet another duck clone I built \"for my one-year-old\" - a 40 cm xlduck. The RL policy runs on an ESP32-S3",
-   "dear qwen4",
-   "I Built a Robotic Shark From Scratch!"
+   "Ultimate UNO reverse!",
+   "Demis Hassabis reposted this, lmao.",
+   "[Inkling-2-Mini-3D-Coder",
+   "79% of AI GPU's are Idle - Companies Have Billions in Dark GPU's",
+   "Qwen and the Manifesto...",
+   "I'm a student in Japan, and my dream is to open a café where cute humanoid robots serve customers! My latest V12 is nearing completion, so here's a video demonstrating its movements.",
+   "Testing my DIY humanoid robot arm (V12)",
+   "MI50 32GB: temperature vs 140 mm fan speed"
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "2026-11-30 AI 科技日報 ｜ 黃仁勳赴美參眾兩院說明 Nvidia 立場 ✕ dgtlmoon/changedetecti…"
   ],
   "国内 · AI / 科技 热度激增": [
-   "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】"
+   "大肥鱼害得全校都知道我爸的名字了！【人和肥鱼06】【AI演绎小剧场】",
+   "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】",
+   "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】",
+   "【东堂葵无伤宿傩】所谓的拍手，是发自灵魂的喝彩！【B站AI创造公开赛】"
   ]
  }
 }
