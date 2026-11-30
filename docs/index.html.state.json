@@ -1,89 +1,93 @@
 {
- "updated": "11-30 07:50:38",
+ "updated": "12-01 07:50:37",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Why I can't sell you a €1 email inbox",
-   "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "Banned from Google?",
-   "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
-   "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "If you want failover to work well, use it often",
-   "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "Your family should have a shared two-factor authentication code",
-   "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "Nearly 2B credentials exposed in a publicly accessible database",
-   "Attention Kmart shoppers – music played over the store PA"
+   "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf",
+   "Philip Emanuel Weidmann, developer of Heretic, found dead",
+   "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "CrowdGPT – A Collaboratively Trained AI",
+   "Behringer shuts down its German development center after 37 Years",
+   "Cryptanalytic result from Anthropic: paper title leaked",
+   "A 5090 has more transistors than existed on the planet in 1972",
+   "Writing a paper is no longer a signal",
+   "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "Roc version 0.1.0, eight years in the making",
+   "No WiFi on British Airways today: SSL certificate expired"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "Marvisak/VIctory",
    "trustno1-coder/VIctory-NVIDIA",
+   "gary23w/f-ck_data_brokers",
+   "Reukix/Reloc",
+   "nexu-io/opengame",
    "alesha-pro/llm.asm",
    "Leaf82770/windows-mica-backdrop-customizer",
-   "nexu-io/opengame",
-   "Reukix/Reloc",
    "quartzdev666/windows-pdf-editor",
-   "Codelab781/windows-clipboard-sync-manager"
+   "hollow-445/windows-keyboard-manager"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "优必选发布全新一代人形机器人Walker S3",
-   "人形机器人“上岗” 有了新国标",
-   "【国内动态】优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
-   "据报道，Samsung 人形机器人将亮相 CES",
-   "新浪网·",
-   "【大咖观点】何小鹏谈“IRON 人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲",
-   "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控",
-   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元"
+   "鸿蒙具身智能操作系统发布，人形机器人生态化提速，机器人ETF易方达（159530）标的指数收涨8.5%",
+   "A股11月红盘收官 昨日全市场近5000只个股上涨",
+   "人形机器人传感器大增量！单台需要10颗以上TMR，物理AI感知系统迎来升级！生物制造产业发展“十五五”规划发布——《投资早参》",
+   "【企业风采】RealAI联合智源等发布具身智能「人感安全」白皮书",
+   "先导智能11月30日回应人形机器人话题：与客户围绕四大方向开展协同布局_公司新闻",
+   "博杰股份11月30日回应人形机器人话题：已实现测试板块从零到一突破，暂未形成规模化营收_公司新闻",
+   "奥佳华11月30日回应人形机器人话题：机器人业务暂不涉及人形机器人领域_公司新闻",
+   "万里扬11月30日回应人形机器人话题：机器人减速器客户以国内整机厂为主_公司新闻"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
-   "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
-   "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-   "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation"
+   "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+   "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+   "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+   "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment"
   ],
   "实验室动态（近 72 小时）": [
-   "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+   "State of Open Source on Hugging Face: Fall 2026",
+   "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "AutoFA: Towards Targeted AI Improvement",
+   "Edge AI in wonderland",
+   "Netomi unlocks the agentic web for the enterprise",
+   "People must remain in control of the future",
+   "Smart Biz iT builds a cyber coach for small businesses with dots"
+  ],
+  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
+   "汽轮科技：公司未开展人形机器人相关零部件的研发"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "sqlite-utils 4.2.2",
-   "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
-   "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-   "Jensen Huang scheduled to testify before Congress this week",
-   "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-   "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
-   "Whatever you do with AI, don’t use it to secretly record your dates",
-   "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-   "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)"
+   "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)",
+   "A mystery cybersecurity paper is sowing panic in the AI world",
+   "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "Week Progress",
+   "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
+   "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "Apple launches its first (RED) products in three years"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "特朗普：英伟达CEO黄仁勋将推出新芯片",
-   "IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛加入华为鸿图计划；张朝阳称庆幸搜狐没做大模型；重返中国《愤怒的小鸟》上架 App Store...",
-   "Anthropic 七位联创 IPO 首日合计套现近 20 亿美元",
-   "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-   "Mercor计划布局亚洲市场，应对AI训练数据需求增长",
-   "Telegram 创始人 Pavel Durov 警告：黑客利用老旧 iOS 版本漏洞开展攻击行动，苹果 iPhone 用户应及时更新系统",
-   "月之暗面开发者关系负责人唐飞虎自曝离职",
-   "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-   "SpaceX和特斯拉接近合并，目前重点敲定换股比例"
+   "三星争取成为亚马逊、谷歌下一代服务器CPU第二供应商，目标2028年量产",
+   "苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力",
+   "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁",
+   "Signal 将阻止 AI 助手通过屏幕读取消息",
+   "「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷",
+   "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+   "Anthropic CEO：自研下一代大模型主动推迟预训练六周",
+   "Anthropic 发布格密码学研究论文，称尚未对现实安全系统构成威胁",
+   "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产..."
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Ultimate UNO reverse!",
-   "Demis Hassabis reposted this, lmao.",
-   "[Inkling-2-Mini-3D-Coder",
-   "79% of AI GPU's are Idle - Companies Have Billions in Dark GPU's",
-   "Qwen and the Manifesto...",
-   "I'm a student in Japan, and my dream is to open a café where cute humanoid robots serve customers! My latest V12 is nearing completion, so here's a video demonstrating its movements.",
+   "Anthropic has likely made a major breakthrough in theoretical cryptanalysis",
+   "4 years ago today, OpenAI quietly released a 'research preview' called ChatGPT",
+   "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
+   "Creator of AI uncensoring tool Heretic, dound dead inside his Indian home.",
+   "My robot learned to stand up through Reinforcement Learning",
    "Testing my DIY humanoid robot arm (V12)",
-   "MI50 32GB: temperature vs 140 mm fan speed"
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "2026-11-30 AI 科技日報 ｜ 黃仁勳赴美參眾兩院說明 Nvidia 立場 ✕ dgtlmoon/changedetecti…"
+   "Three LLMs hand-wrote every weight of a chess neural net with zero training. Best reached ~3,000 Elo [P",
+   "Local AI isn't a cost to amortize. It's a declaration of independence."
   ],
   "国内 · AI / 科技 热度激增": [
-   "大肥鱼害得全校都知道我爸的名字了！【人和肥鱼06】【AI演绎小剧场】",
-   "我把Steam复刻搬进了B站游玩Toy【点击即玩】ToyToy【B站AI创造公开赛】",
-   "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】",
-   "【东堂葵无伤宿傩】所谓的拍手，是发自灵魂的喝彩！【B站AI创造公开赛】"
+   "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】"
   ]
  }
 }
