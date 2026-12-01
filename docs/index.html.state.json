@@ -1,90 +1,96 @@
 {
- "updated": "12-01 07:50:37",
+ "updated": "12-02 00:19:01",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-   "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf",
-   "Philip Emanuel Weidmann, developer of Heretic, found dead",
-   "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "Advent of Code 2026",
+   "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "Hetzner Inference API",
+   "Bob's Company",
+   "Micromorts – visualizing your chances of dying doing everyday activities",
+   "Squashfs: Fix a lot of AI issues and AI style issues",
+   "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "Goals don't work. Rely on your values",
+   "Best Buy Putting 4K UHD Discs Back on Store Shelves",
    "CrowdGPT – A Collaboratively Trained AI",
-   "Behringer shuts down its German development center after 37 Years",
-   "Cryptanalytic result from Anthropic: paper title leaked",
-   "A 5090 has more transistors than existed on the planet in 1972",
-   "Writing a paper is no longer a signal",
-   "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "Roc version 0.1.0, eight years in the making",
-   "No WiFi on British Airways today: SSL certificate expired"
+   "Show HN: A GUI for polishing the text your coding agent writes",
+   "Advent of Puzzles – An advent calendar with 25 logic puzzles"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "trustno1-coder/VIctory-NVIDIA",
-   "gary23w/f-ck_data_brokers",
    "Reukix/Reloc",
    "nexu-io/opengame",
+   "gary23w/f-ck_data_brokers",
    "alesha-pro/llm.asm",
-   "Leaf82770/windows-mica-backdrop-customizer",
-   "quartzdev666/windows-pdf-editor",
-   "hollow-445/windows-keyboard-manager"
+   "Kite725/doom-engine-windows",
+   "xeno131747/unreal-engine-archive-explorer",
+   "rowanbyte83/windows-volume-mixer"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "鸿蒙具身智能操作系统发布，人形机器人生态化提速，机器人ETF易方达（159530）标的指数收涨8.5%",
-   "A股11月红盘收官 昨日全市场近5000只个股上涨",
-   "人形机器人传感器大增量！单台需要10颗以上TMR，物理AI感知系统迎来升级！生物制造产业发展“十五五”规划发布——《投资早参》",
-   "【企业风采】RealAI联合智源等发布具身智能「人感安全」白皮书",
-   "先导智能11月30日回应人形机器人话题：与客户围绕四大方向开展协同布局_公司新闻",
-   "博杰股份11月30日回应人形机器人话题：已实现测试板块从零到一突破，暂未形成规模化营收_公司新闻",
-   "奥佳华11月30日回应人形机器人话题：机器人业务暂不涉及人形机器人领域_公司新闻",
-   "万里扬11月30日回应人形机器人话题：机器人减速器客户以国内整机厂为主_公司新闻"
+   "【公告全知道】稀土永磁+人形机器人+具身智能+特斯拉！公司具身机器人产品获世界知名科技公司定点",
+   "对话何小鹏：2030年海外营收占一半，做机器人比汽车难20倍",
+   "6天4板！明明是女鞋企业，却被炒成人形机器人概念股，天创股份紧急辟谣",
+   "梁文锋加码物理AI！DeepSeek官网正式开放具身智能方向人才岗位",
+   "LG电子官宣CES 2027前夕首发双足版本LG CLOiD人形机器人",
+   "公告全知道",
+   "智微智能智算与具身智能业务持续推进：NVIDIA、Intel、Rockchip 三大平台推出 “智擎” 系列产品线",
+   "国家队加持！智元拿下数十亿融资，估值超600亿"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-   "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-   "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-   "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment"
+   "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+   "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+   "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+   "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation"
   ],
   "实验室动态（近 72 小时）": [
+   "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
    "State of Open Source on Hugging Face: Fall 2026",
-   "Introducing Olmicro: Small, efficient hybrid models built in the open",
    "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
    "AutoFA: Towards Targeted AI Improvement",
    "Edge AI in wonderland",
    "Netomi unlocks the agentic web for the enterprise",
-   "People must remain in control of the future",
-   "Smart Biz iT builds a cyber coach for small businesses with dots"
+   "People must remain in control of the future"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "汽轮科技：公司未开展人形机器人相关零部件的研发"
+   "光智科技：公司磷化铟衬底产能稳步爬坡 出货规模持续提升",
+   "阳光电源旗下氢能科技公司增资，新增合肥产投资本等为股东",
+   "韩国网友不满：中国开源AI大模型不能授权给韩国人用",
+   "华宝新能等成立科技公司，含AI软件开发业务"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)",
-   "A mystery cybersecurity paper is sowing panic in the AI world",
+   "Nvidia CFO Colette Kress, who served as interim CEO during Jensen Huang's ouster, says the company's momentum and growth remain intact after the scandal (Bloomberg)",
+   "Quoting Josh Dunsterville",
+   "Google expands its tools for publishers as search traffic dries up",
+   "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+   "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
    "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "Petual, which builds AI tools to help companies with Sarbanes-Oxley financial compliance, raised a $25M Series A led by Iconiq, taking its total raised to $45M (Camila Grigera Naón/Fortune)",
    "Week Progress",
-   "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
-   "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "Apple launches its first (RED) products in three years"
+   "Huang defends China chip strategy, denies national security violations"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "三星争取成为亚马逊、谷歌下一代服务器CPU第二供应商，目标2028年量产",
-   "苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力",
-   "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁",
-   "Signal 将阻止 AI 助手通过屏幕读取消息",
-   "「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷",
-   "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-   "Anthropic CEO：自研下一代大模型主动推迟预训练六周",
-   "Anthropic 发布格密码学研究论文，称尚未对现实安全系统构成威胁",
-   "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产..."
+   "三星 zNAND-O 存储或仅限端侧 AI 设备 预计 2028 年亮相",
+   "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+   "让怪兽在游戏中跳“闪身步”，总共分几步？",
+   "Google 宣布扩大短信验证以解锁被封禁的账号",
+   "美股大型科技股盘前涨多跌少，英伟达涨超4%",
+   "既做智能体又造机器人，树根科技在下一盘什么棋？",
+   "英伟达与 Cerebras 达成战略合作 后者盘前大涨逾 15%",
+   "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
+   "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Anthropic has likely made a major breakthrough in theoretical cryptanalysis",
-   "4 years ago today, OpenAI quietly released a 'research preview' called ChatGPT",
-   "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
    "Creator of AI uncensoring tool Heretic, dound dead inside his Indian home.",
+   "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
+   "Google halts the Anthropic domination",
+   "roasted the entire AI industry 😭",
    "My robot learned to stand up through Reinforcement Learning",
-   "Testing my DIY humanoid robot arm (V12)",
-   "Three LLMs hand-wrote every weight of a chess neural net with zero training. Best reached ~3,000 Elo [P",
-   "Local AI isn't a cost to amortize. It's a declaration of independence."
+   "R.I.P - Philipp Emanuel Weidman (P-E-W) - Creator Of Heretic",
+   "Why did DeepSeek lose its crown as the Chinese iconic LLM?",
+   "SO-ARM102 is now on MakerWorld"
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "Anthropic AI 揭露量子演算法漏洞 動搖後量子加密安全性｜2026.12.01｜@OrangeAINEWS"
   ],
   "国内 · AI / 科技 热度激增": [
    "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】"
