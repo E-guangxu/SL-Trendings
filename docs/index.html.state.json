@@ -1,104 +1,93 @@
 {
- "updated": "12-03 05:23:51",
+ "updated": "12-04 07:50:46",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "NSA advises immediate transition to post-quantum cryptography",
-   "What to Make of the NSA Advisory",
-   "Don't Trust People Who Talk Like This",
-   "Anthropic and OpenAI should release their secret internal models",
-   "The end of freelance web development",
-   "Apple honors Warren Buffett on their homepage",
-   "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-   "Amber Eye: a Slay the Spire engine approaching top-level play",
-   "Zig gets improved float parser/formatter",
-   "Fortnite is now available on Linux through Proton",
-   "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-   "Subminute CI"
+   "Prelude 9B open European model",
+   "Rex is now available to everyone",
+   "NixOS 26.11",
+   "Redmond WA Police secretly implemented AI mass surveillance",
+   "Cloudflare will be fully post-quantum in 2027",
+   "How Far Behind Are Open-Weight Models?",
+   "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+   "Laravel for COBOL",
+   "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "Post-quantum key exchange in Tailscale v1.106",
+   "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "How to hard-fork to save most funds in a quantum emergency (2024)"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
+   "wrong-nebula/forma",
    "mxhm11cr/WSM",
-   "gary23w/f-ck_data_brokers",
-   "readmet3xt-lab/foxhound",
-   "Wangdev0/ebti",
+   "luka0x12/Lyra",
    "Nwflower/Reims-Go",
+   "Wangdev0/ebti",
    "antfu/img-auto-parallax",
-   "sol1560/Captae",
-   "beautifulrem/tdl-next"
+   "Futureppo/fuck_baidunetdisk",
+   "finiteloop/truss"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "机器人赛道有望迎来更多催化，人形机器人板块反弹，机器人ETF易方达（159530）今日获超1亿份净申购",
-   "国产运控芯片为机器人锻造“神经中枢”",
-   "用“自营”模式做数据基建 元点科技郭江亮：具身智能3—5年将跑出通用型物理AI大脑",
-   "对话何小鹏：2030年海外营收占一半，做机器人比汽车难20倍",
-   "一家机器人芯片民企的“减法”突围",
-   "人形机器人+具身智能+稀土永磁+低空经济！公司具身机器人电机转子模组获海外巨头定点，订单爬坡上量丨公告跟踪",
-   "我国拟制定标准规范人形机器人伦理设计要求",
-   "具身智能赛场亮剑！2026中国机器人大赛，北工大一等奖+5"
+   "【国际动态】沃尔沃将人形机器人引入汽车工厂：AEON正在接受岗位训练，计划2027年年中上岗",
+   "CES 2027 具身智能前瞻：模型加速之后，机器人怎样把工作做好？",
+   "【产业观察】破100万台！权威预测：2031年人形机器人将迎百万爆发，但有一大核心死穴还没解决",
+   "具身数据站上投资风口",
+   "星宸科技12月3日回应具身智能话题：新一代具身智能运动控制芯片已完成投片_公司新闻",
+   "电连技术12月3日回应具身智能话题：车载连接器技术可复用于具身智能感知数据传输_公司新闻",
+   "博威合金12月3日回应人形机器人话题：连接器、引线框架、液冷散热材料均可应用_公司新闻",
+   "小鹏人形机器人定价将超30万元；央行：进一步完善人工智能企业融资支持体系｜数智早参"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "WASD: Writing Agents Steer Dreams",
-   "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
-   "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
-   "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations"
+   "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+   "SomaWAM: Learning How the Body Meets the World",
+   "AnyH: One Action-Chunking Policy for Any Execution Horizon"
   ],
   "实验室动态（近 72 小时）": [
+   "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "How we measure alignment",
+   "Pillsbury is rethinking access to its collective legal knowledge",
+   "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "The demand for frontier intelligence",
-   "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "Bringing dots to more people in ChatGPT",
-   "OpenAI and AWS expand partnership at re:Invent",
-   "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "State of Open Source on Hugging Face: Fall 2026",
-   "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-  ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "我国将实施“人工智能+城市治理”行动",
-   "DeepSeek再开源，国产算力加速突围",
-   "科大讯飞在济宁成立信息科技公司，注册资本2000万",
-   "中微半导在天津成立津芯科技公司，注册资本1000万",
-   "纵横通信等成立光芯科技公司 含集成电路芯片业务"
+   "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project (Reuters)",
-   "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "Large CSV imports in Datasette (Datasette Advent Day 1)",
-   "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)",
-   "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate"
+   "Silicon Valley, is this your king?",
+   "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+   "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+   "Quoting Matthew Prince",
+   "Rumors of the encryption AI apocalypse keep coming",
+   "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D'Anastasio/Bloomberg)",
+   "The most important indicator in AI hasn’t turned red yet"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
-   "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
-   "教师在帮助学生解难题上优于 AI",
-   "深圳华强：公司AI算力综合服务业务仍处发展初期阶段",
-   "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
-   "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-   "英伟达发布人形机器人开放模型、安全认证芯片等三项成果",
-   "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
-   "Steam 用户中使用 Linux 比例达到 4.18%"
+   "武汉天源：重新签订 36.4 亿元储能项目合同 新增 10% 履约保证金",
+   "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
+   "马斯克在特斯拉股东大会力推机器人与AI战略，回避SpaceX合并议题",
+   "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
+   "Steam 11 月发行游戏逾半数使用生成式 AI",
+   "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+   "特斯拉董事长：与 SpaceX 合并谈判尚未达成协议",
+   "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新",
+   "Meta推出Muse Charm AI硬件设备"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats. this model has zero chill 😭",
-   "Google DeepMind releases CellGemma, a new open model that predicts how human cells react to medicines",
-   "Amazon Ergo Uncensored",
-   "I trained a 1.51M parameter Transformer from scratch inside Ring-0 TempleOS V5.03 in pure HolyC (1,241 tok/s), plus a live browser TempleOS VM & SFT trainer",
-   "TMLR is changing their review process [D",
-   "Businesses shifting to local hosting are seeing financial gains, could it be that open models are finally starting to take hold for white-collar minds?",
-   "Huawei releases simple trick to reduce the size of diffusion models to let the run on device",
-   "How I structured a robot so the arm runs at 500 Hz while an AI planner thinks at 1 Hz (animated architecture)"
+   "CEO of Cloudflare on Joint Statement",
+   "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI that reportedly gave him access to virtually unlimited tokens, leaving him facing a claim for over $600,000 in damages",
+   "Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic",
+   "Qwen4 support merged in llama.cpp",
+   "Rare politician W — “it’s all overblown to keep AI out of your home”",
+   "Built my first robot to explore a partially collapsed tunnel my son and I found in the woods. Learned the hard way why Mars rovers don't use tracks",
+   "Hybrid stepper + AC servo synced over EtherCAT from plain Python: interleaved pins test",
+   "DeepSeek may stop giving away its most powerful AI, citing cyberattack and bioweapon risks"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "谷歌发布Gemini 4 Live及同传模型，响应快3倍",
-   "US-China AI Humanoid Robot Race: Who Gets the Head Start? (Mandarin)"
+   "八大科技巨头紧急联合发声！AI正在动摇全球加密体系，下一轮科技投资机会来了？"
   ],
   "国内 · AI / 科技 热度激增": [
-   "谢娜全平台删除争议AI图",
-   "徐直军称昇腾中国份额超英伟达",
-   "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
-   "DeepSeek交出国产芯片最需要的命脉"
+   "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】"
   ]
  }
 }
