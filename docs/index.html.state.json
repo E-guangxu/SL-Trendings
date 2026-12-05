@@ -1,39 +1,39 @@
 {
- "updated": "12-05 07:50:37",
+ "updated": "12-06 07:50:34",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "I just heard from a reliable source that ECC P-256 was broken",
-   "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-   "Into which trinitarian heresy hath ye fallen?",
-   "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "Claude still falls for old jailbreak exploits",
-   "HN Jobs Trends",
-   "Rare books destroyed in truck crash, upending Oakland man's future",
-   "Intellectual Debt After Generative AI",
-   "Our next chapter: Thunderbird Technologies Corporation",
-   "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "Avoiding embarrassment is getting expensive"
+   "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "RSS Still Works",
+   "Your Attention Costs $100k",
+   "Anthropic is not living up to its ideals",
+   "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "OpenBridge, a modern standard for industrial UIs",
+   "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "Google Play Integrity locks out alternative operating systems",
+   "Mistral Vibe: The coding agent for chonky codebases",
+   "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "Yes, P-256 is probably cooked",
+   "Cryptography rumors are getting more specific"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
+   "gamingwithhomie/larp",
    "wrong-nebula/forma",
    "mxhm11cr/WSM",
+   "rinbayconra1977/mit-institute-free-ai-api",
+   "okimesem1983/blender-ai-mcp-addon",
    "luka0x12/Lyra",
-   "RX-003/g1-multiline-research",
-   "sarvarbekabdupattoyev/dictator-win",
-   "Nwflower/Reims-Go",
-   "Wangdev0/ebti",
-   "Futureppo/fuck_baidunetdisk"
+   "GTA-Vl-Port-PC/.github",
+   "openai/mcpfs"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "何小鹏称小鹏人形机器人定价超30万元",
-   "智元与澳琴两地签署合作文件 共同推动具身智能产业发展",
-   "临平明确新的目标定位",
-   "享刻智能：AI拆解湘菜锅气 算法复刻大师颠勺",
-   "Gino 1 量产曝光！极智嘉跑出人形机器人落地加速度",
-   "人形机器兵首次亮相中国航展，给未来战场带来哪些改变？",
-   "中国管制先进机器人出口 北京能否获得继稀土之后的科技筹码？",
-   "特斯拉股东大会，马斯克释放新信号！人形机器人将贡献约80%的收入！"
+   "2026人形机器人与具身智能实景实训挑战赛开幕",
+   "2026人形机器人与具身智能实景实训挑战赛在马鞍山开幕",
+   "机器人学习忙",
+   "马斯克：特斯拉AI4芯片潜力还没榨干，AI5先给Optimus人形机器人用",
+   "【图】何小鹏：小鹏人形机器人IRON定价超30万元 利润有望超过汽车业务",
+   "马斯克称他所知的人形机器人量产对手都在中国",
+   "具身智能洗牌前夜，一场关于技术与生存的对话",
+   "小鹏人形机器人定价超30万，何小鹏预测未来3至5年利润有望超汽车"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
@@ -42,52 +42,58 @@
    "Agentic Policies: A Tutorial"
   ],
   "实验室动态（近 72 小时）": [
+   "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "Expanding AI access for California’s public servants",
    "Ash: a leading Physical AI model built for the edge",
-   "Sierra completes 3 months of work in 2 days with Codex",
    "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "Sierra completes 3 months of work in 2 days with Codex",
    "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "How we measure alignment",
-   "Pillsbury is rethinking access to its collective legal knowledge"
+   "How we measure alignment"
+  ],
+  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
+   "中外科学家云南腾冲论道通用人工智能"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-   "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
-   "Rumors of the encryption AI apocalypse keep coming",
-   "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "Ars Live: How to make sure AI benefits society",
-   "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-   "November sponsors-only newsletter",
-   "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
-   "Silicon Valley, is this your king?"
+   "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+   "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+   "Quoting Joint statement from OpenAI and Anthropic",
+   "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
+   "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
-   "台积电再向美国追加 1000 亿美元投资",
-   "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
-   "英国 AI 大臣建议英国人开设两个银行账号",
-   "美股大型科技股盘前跌多涨少，英伟达跌超4%",
-   "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-   "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术",
-   "报道：三星洽谈约 150 亿美元收购 Modexus 拓展数据中心业务",
-   "AI Coding狂飙，离企业生产力还有多远？"
+   "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+   "团队研发晶圆级异质集成光子芯片 实现极高量子效率",
+   "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+   "国产储能产品海外爆单，储能产品订单火到按小时发货",
+   "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+   "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
+   "俄公司用脑机接口改造鸽子 启动航拍商业试运营",
+   "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
+   "Claude预训练loss曲线公开！烧掉的算力远低预期"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI that reportedly gave him access to virtually unlimited tokens, leaving him facing a claim for over $600,000 in damages",
-   "Qwen 4 35B A3B is the first model (at this scale) that feels like a frontier model.",
-   "Brain activity might be the next modality. Sabi’s Brain LLM bolts a brain model onto an LLM the way vision models bolted on an image encoder",
-   "Built my first robot to explore a partially collapsed tunnel my son and I found in the woods. Learned the hard way why Mars rovers don't use tracks",
-   "Alibaba is suing me for $600,000 in damages",
-   "Which phenomenal papers, blog articles, courses, books, dissertations have you gone through that proved pivotal for your research or engineering work in ML? [D",
-   "Qwen4-35B-A3B vs Qwen3.8-27B on the same H200: about 7× faster, about 3.5 points lower on hard questions"
+   "An OpenAI model broke a 50-year barrier in computer science just to finish a different prompt, and they didn't even notice",
+   "I don't think people really consider or understand what is currently happening in the AI space. If other countries do not rapidly reconsider their level of AI investment AI could become the greatest transfer of country to country wealth in history.",
+   "Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights)",
+   "Qwen 4 having the literal word \"Taiwan\" be replaced.",
+   "Qwen4-35B at 1M context on two AMD R9700s: a 950K prompt prefilled in 2 minutes, full setup inside",
+   "Elon Musk: “I’m not currently aware of any company outside of China that is able to scale robotics production.”",
+   "Retro inspired quadruped!",
+   "Final-year ML PhD with 5 first-author A* papers but no industry experience. How would you proceed? [D"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "《每日速报·日间合集》2026-12-04｜硅谷科技+长寿前沿+移民速报"
+   "英伟达延迟提交财报！半导体单日暴跌6.4%，我开始把英伟达换成另一只股票",
+   "《每日速报·日间合集》2026-12-05｜硅谷科技+长寿前沿+移民速报"
   ],
   "国内 · AI / 科技 热度激增": [
-   "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
-   "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】"
+   "《底层代码の冲突》",
+   "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+   "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】"
   ]
  }
 }
