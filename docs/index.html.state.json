@@ -1,96 +1,96 @@
 {
- "updated": "12-07 07:50:41",
+ "updated": "12-08 07:50:43",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "Making open-source models reliable research assistants for mathematicians",
-   "LLM UI smells and how to avoid them",
-   "Cracking the cryptogram in a Zürich law firm's window",
-   "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-   "Local models are good enough now",
-   "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "How fast can you break an elliptic curve?",
-   "Show HN: German Enigma Machine Walkthrough",
-   "Mt. Gox still hasn't finished paying creditors, 12 years on",
-   "The bitter lesson for agent memory",
-   "Intel confirms Hyper-Threading flaw in several CPUs"
+   "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "Thank You HN: Six Years of Mathematics",
+   "Materia-UI: A Final Fantasy VII UI component library",
+   "They are vibecoding in the field",
+   "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "Critical Vulnerability Chain in TeamViewer Clients",
+   "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+   "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "Ask HN: Is Learning a Waste of Time?",
+   "Small acts of kindness matter more than you think (2023)",
+   "So all software is free as in money now?",
+   "P-256, Workhorse Elliptic Curve, Dies at 29"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "gamingwithhomie/larp",
-   "wrong-nebula/forma",
-   "mxhm11cr/WSM",
+   "larpcity/larp",
+   "wrong-nebula/sculta",
    "HKUDS/Game-Anything",
-   "okimesem1983/blender-ai-mcp-addon",
-   "atomsprout/vphone-windows",
+   "mxhm11cr/WSM",
+   "sai2fast/zword",
    "openai/mcpfs",
-   "luka0x12/Lyra"
+   "atomsprout/vphone-windows",
+   "liebridunin1973/meshmuse"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "风口研报",
-   "小鹏：预计2027年1月高阶通用人形机器人进入硬件量产阶段",
-   "从工具到伙伴：孙富春谈具身智能与最佳雇主的共同进化",
-   "2026人形机器人与具身智能实景实训挑战赛开幕",
-   "从机油标尺到人形机器人 宁波华翔以极致制造拓智能边界",
-   "人形机器人大消息，特斯拉又放预热信号，Optimus 线下亮相要来了！（附概念股）就在周末，特斯拉官方账号提前造势，放出昏暗氛围感拉满的机器人灵巧手特写，配文“为明天做准备”，直接预告伦敦巴特西发电站Glide 冰场的线下活动。本次登场的是Optimus V2.5，看",
-   "小鹏IRON人形机器人明年1月进入硬件量产阶段",
-   "机器人冰上起舞，AI Journey 2026 用三天，让未来科技照进现实！"
+   "物理AI加速落地 具身智能闯进真实场景",
+   "华菱钢铁12月7日回应具身智能机器人话题：联合实验室项目处研发适配与现场试点测试阶段_公司新闻",
+   "阶跃星辰招聘具身智能人才；“豆包工作”剪映插件上线一周使用次数破千万｜未来商业早参",
+   "美中科技战扩展至人形机器人领域 中国企业主导全球市场 - ABC News & Headlines – Australian Broadcasting Corporation",
+   "【视频】人形机器人产线开始爬坡，AI5芯片量产后将提供优化支持",
+   "抢人！MiniMax、月之暗面、DeepSeek布局具身智能",
+   "机器人冰上起舞，AI Journey 2026 用三天，让未来科技照进现实！🔥",
+   "拿下86亿元，今年华为系创业者攻占了具身智能融资榜"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-   "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-   "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
-   "Agentic Policies: A Tutorial"
+   "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+   "A Simple World Action Model",
+   "Denoising Predictive Coding: End-to-End Generative World Models",
+   "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids"
   ],
   "实验室动态（近 72 小时）": [
-   "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "Expanding AI access for California’s public servants",
-   "Ash: a leading Physical AI model built for the edge",
-   "Sierra completes 3 months of work in 2 days with Codex",
-   "Welcome Qwen 4: Cutting-edge intelligence on-device"
+   "Harness Adapters for All, Now!",
+   "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "多家美国科技巨头被曝成立“作战室”，演练应对国会质询",
-   "摩尔线程S5000完成2万卡交付，大模型训练集群已点亮",
-   "台积电未来或在美生产1.4纳米芯片"
+   "DeepSeek等入股温宇瓦力科技公司",
+   "“智启未来·青少年人工智能素养提升公益计划”2026年度总结会在京举行",
+   "三星推进现代汽车2纳米车载芯片生产 目标2030年量产",
+   "威腾电气、晶澳科技等成立新材料科技公司 注册资本1亿元"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
-   "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "Apple could build an App Store for AI agents",
-   "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-   "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
-   "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-   "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "YouTube is demonetizing AI music"
+   "Instinct and DoorDash team up for agent-led deliveries",
+   "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
+   "A web app for running live transcription through Cohere Transcribe 2",
+   "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "Sans AI font turns scraped web text into gibberish for AI bots",
+   "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+   "LLM UI Smells & How to Avoid Them"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "特斯拉：正考虑将人工智能芯片用于汽车，但可能缩短车辆续航里程",
-   "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
-   "Gemini 上线两周调用占比涨 14%",
-   "ESA 寻求启动自己的载人航天计划",
-   "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-   "GPU助量子计算机实时捕获并纠正错误",
-   "开源工具 DAISY 1.2 发布，可将 Windows 游戏转换为 macOS 原生应用",
-   "新加坡国立大学发布具身 AI 基准 WorldLeague",
-   "Linux 5.x 系列内核终止支持"
+   "美航空航天局公布罗曼空间望远镜传回的首批图像",
+   "Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力",
+   "国产大型货运无人机重明 100 样机亮相珠海航展",
+   "AI 订阅服务的留存率较低",
+   "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+   "AI芯片越做越大，先进封装怎么跟？",
+   "特斯拉负责电池生产的副总裁已离职",
+   "三星 Galaxy A58 手机渲染图曝光：弃用“按键岛”设计，9 核 Exynos 1680 芯片",
+   "美股收盘三大股指集体收跌，特斯拉跌 10.4%"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Google just dropped 28K math ⁠⁠⁠research papers on GitHub, all audited and translated i⁠nto Lean by AI",
-   "I don't think people really consider or understand what is currently happening in the AI space. If other countries do not rapidly reconsider their level of AI investment AI could become the greatest transfer of country to country wealth in history.",
-   "Which Qwen4-35B-A3B should you run? I tested BF16, FP8, Strata and a Unsloth GGUF on the same benchmarks",
-   "AI boom is pricing us out of local AI. the cheapest RTX 5090 in Europe went from 3,283€ to 7,500€ this year",
-   "[D",
-   "First powered bench test of my cable-driven knee",
-   "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "Built a hexapod from the ground up with some help from Gemini"
+   "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+   "Axios: The US Government Is Already Secretly Heavily Regulating AI, And Has Already Blocked The Release Of Several Models",
+   "Qwen4-35B-A3B was updated with an improved MTP module",
+   "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)",
+   "Meet Brian",
+   "Built a hexapod from the ground up with some help from Gemini",
+   "Is doing a PhD in AI/CS still worth it? Concerns about industry opportunities after a PhD. [D",
+   "Qwen4 is tired of the pelican"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "【精選】美扶植台灣科技「當年把半導體從日本搬來」！不只晶片＋AI「吳嘉隆預測第3座護國神山是它」-《寶傑怎麼說》 劉寶傑",
-   "中国可控核聚变技术颠覆性突破，直接解决各项资源卡脖子难题！#锚点"
+   "Everyone’s Doing AI—Who’s Actually Making Money? | After Meeting EP. 224"
   ],
   "国内 · AI / 科技 热度激增": [
-   "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】"
+   "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+   "【AI娘在大学】5~8集合集篇",
+   "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+   "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】"
   ]
  }
 }
