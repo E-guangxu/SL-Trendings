@@ -1,19 +1,19 @@
 {
- "updated": "12-08 07:50:43",
+ "updated": "12-09 07:50:45",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "Thank You HN: Six Years of Mathematics",
-   "Materia-UI: A Final Fantasy VII UI component library",
-   "They are vibecoding in the field",
-   "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "Critical Vulnerability Chain in TeamViewer Clients",
-   "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-   "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-   "Ask HN: Is Learning a Waste of Time?",
-   "Small acts of kindness matter more than you think (2023)",
-   "So all software is free as in money now?",
-   "P-256, Workhorse Elliptic Curve, Dies at 29"
+   "Nano Banana 3",
+   "Tell HN: Ten years ago I asked HN for help",
+   "The EU is sneaking Chat Control through the backdoor",
+   "After the Lead Detonation in Iowa",
+   "Security Update Regarding HashiCorp CI Systems",
+   "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "Ask HN: I'm burned out",
+   "Vega",
+   "State of AI, 2026",
+   "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "Frank Miller has died",
+   "Life has seven secrets but I can only remember one at a time"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "larpcity/larp",
@@ -21,76 +21,69 @@
    "HKUDS/Game-Anything",
    "mxhm11cr/WSM",
    "sai2fast/zword",
-   "openai/mcpfs",
+   "shengshu-ai/Vidu-S3",
    "atomsprout/vphone-windows",
-   "liebridunin1973/meshmuse"
+   "righrasliastif1987/quadsmith"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "物理AI加速落地 具身智能闯进真实场景",
-   "华菱钢铁12月7日回应具身智能机器人话题：联合实验室项目处研发适配与现场试点测试阶段_公司新闻",
-   "阶跃星辰招聘具身智能人才；“豆包工作”剪映插件上线一周使用次数破千万｜未来商业早参",
-   "美中科技战扩展至人形机器人领域 中国企业主导全球市场 - ABC News & Headlines – Australian Broadcasting Corporation",
-   "【视频】人形机器人产线开始爬坡，AI5芯片量产后将提供优化支持",
-   "抢人！MiniMax、月之暗面、DeepSeek布局具身智能",
-   "机器人冰上起舞，AI Journey 2026 用三天，让未来科技照进现实！🔥",
-   "拿下86亿元，今年华为系创业者攻占了具身智能融资榜"
+   "人形机器人出货量猛增，进厂“真干活”的可能不足一成",
+   "破解具身智能“数据荒”，杭州启动具身智能领域国家数据标注先行先试",
+   "【国内动态】韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+   "DeepSeek多起机器人布局曝光",
+   "大渡口：打造具身智能新高地",
+   "智元具身智能端到端方案落地芯片封测",
+   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元",
+   "机器人大战，谁先走对了路？小鹏、宇树、优必选和特斯拉的四种答案"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-   "A Simple World Action Model",
-   "Denoising Predictive Coding: End-to-End Generative World Models",
-   "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids"
+   "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+   "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+   "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+   "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory"
   ],
   "实验室动态（近 72 小时）": [
-   "Harness Adapters for All, Now!",
-   "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-  ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "DeepSeek等入股温宇瓦力科技公司",
-   "“智启未来·青少年人工智能素养提升公益计划”2026年度总结会在京举行",
-   "三星推进现代汽车2纳米车载芯片生产 目标2030年量产",
-   "威腾电气、晶澳科技等成立新材料科技公司 注册资本1亿元"
+   "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "Scaling a coordinated response to critical vulnerabilities",
+   "Perplexity builds and secures AI search with Codex and Daybreak",
+   "Millennium expands access to OpenAI models and expertise",
+   "Post-quantum SSH on the Hub",
+   "Harness Adapters for All, Now!"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Instinct and DoorDash team up for agent-led deliveries",
-   "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
-   "A web app for running live transcription through Cohere Transcribe 2",
-   "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "Sans AI font turns scraped web text into gibberish for AI bots",
-   "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
-   "LLM UI Smells & How to Avoid Them"
+   "Microsoft expands access to GTA VI on Xbox Cloud Gaming to select Samsung smart TVs, letting users stream the game without needing to own an Xbox console (Tom Warren/The Verge)",
+   "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "Earshot: speech to text that stays on your device",
+   "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal)",
+   "Concept raises $18M to teach AI agents how to be good coworkers",
+   "Quoting Anthropic"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "美航空航天局公布罗曼空间望远镜传回的首批图像",
-   "Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力",
-   "国产大型货运无人机重明 100 样机亮相珠海航展",
-   "AI 订阅服务的留存率较低",
-   "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-   "AI芯片越做越大，先进封装怎么跟？",
-   "特斯拉负责电池生产的副总裁已离职",
-   "三星 Galaxy A58 手机渲染图曝光：弃用“按键岛”设计，9 核 Exynos 1680 芯片",
-   "美股收盘三大股指集体收跌，特斯拉跌 10.4%"
+   "券商集体封堵投资者“刷测评”漏洞，测评次数单日最多2次",
+   "十铨科技发布新款 DDR5 内存：支持 AMD EXPO ULL 速率可达 6000MT/s",
+   "145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域",
+   "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+   "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+   "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+   "白宫超级智能工作组召集企业CEO举行网络安全圆桌会议",
+   "OpenAI 将派驻工程师进驻 Millennium 的团队",
+   "IT早报 1209：段永平谈 AI 冲击“码农的工作大概是没了”；小米汽车“Ultra 年度之夜”定档；国内首个智驾险在北京试点落地；曝特斯拉解散 4680 电池团队..."
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
-   "Axios: The US Government Is Already Secretly Heavily Regulating AI, And Has Already Blocked The Release Of Several Models",
-   "Qwen4-35B-A3B was updated with an improved MTP module",
-   "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)",
+   "Cognitive offload",
+   "​Someone just \"debugged\" all of U.S. federal law like computer code—finding 65,000+ errors, including 1,500+ logic bugs like a real child disability rule that says it \"applies only to a child it does not apply to\"",
+   "2.5 years ago, Claude Instant offered 100k context at a time GPT-4 had 8k. This month, Qwen4 offer 1mil on 35b MOE. How far we've come.",
    "Meet Brian",
-   "Built a hexapod from the ground up with some help from Gemini",
-   "Is doing a PhD in AI/CS still worth it? Concerns about industry opportunities after a PhD. [D",
-   "Qwen4 is tired of the pelican"
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "Everyone’s Doing AI—Who’s Actually Making Money? | After Meeting EP. 224"
+   "MoE streaming now on llama.cpp",
+   "Qwen4 35B running on iPhone",
+   "I added a ratchet tensioner to my cable-driven knee",
+   "Research Engineer vs Research Scientist [R"
   ],
   "国内 · AI / 科技 热度激增": [
    "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
-   "【AI娘在大学】5~8集合集篇",
-   "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-   "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】"
+   "【AI娘在大学】5~8集合集篇"
   ]
  }
 }
