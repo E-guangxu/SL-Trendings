@@ -1,19 +1,19 @@
 {
- "updated": "12-11 07:50:40",
+ "updated": "12-12 07:50:44",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "GitHub Sponsors took a $1k fee on a $1k donation",
-   "Worst Car Rental Ever",
-   "GitLab pushes a prompt injection to every instance",
-   "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-   "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
-   "Attention really is all you need",
-   "Private equity is making pet care worse, vets and owners say",
-   "Gemini Transcribe 1",
-   "Qwen-SVG",
-   "The vulnerability flood is 40 years of technical debt [pdf",
-   "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-   "Visualizing code helps a lot"
+   "GPT-6.3 Astra",
+   "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "IBM banning communications about HashiCorp incident",
+   "OpenFace – A permanent archive for open-source AI models",
+   "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "Jank is being renamed to ClojureNative",
+   "Portable Markdown – A PDF Alternative",
+   "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "A Statement from Cryptography Researchers",
+   "Compromising Global Passport, Visa and Immigration Systems",
+   "Crush v1.0"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "tiann/iDroid",
@@ -21,75 +21,71 @@
    "anomalyco/tear",
    "HKUDS/Game-Anything",
    "Misakago/langcore-live2d-studio",
-   "facebookresearch/universal-brain",
-   "sai2fast/zword",
-   "QwinkleTee/fastsh"
+   "skuza-oss/vodka",
+   "anshpay/simbox",
+   "sai2fast/zword"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "优必选入列中东首只人形机器人ETF前十大成份股",
-   "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-   "宇树科技王兴兴：具身智能“GPT时刻”接近临界点；博通CEO：XPU正在快速抢占商用GPU的市场份额｜数智早参",
-   "VLA模型是什么？2026年量产车已上路，3个维度说清它和世界模型的区别+FAQ",
-   "【视频】何小鹏：小鹏人形机器人定价将超30万元",
-   "多空辩论更新：统联精密越南产能可交付、人形机器人赛道获第三方锚点，短空长多错位未改",
-   "人形机器人硬件降价，算法岗位薪资高企",
-   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元"
+   "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
+   "贾跃亭交付旗舰人形机器人 一台价格超86万元",
+   "地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点",
+   "前地平线世界模型负责人尹炜创业，LogicOrigin拿下超亿元天使轮，牵手Sharpa",
+   "卡住人形机器人量产的万元零件，被中国汽配厂干成了标准件",
+   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元",
+   "从投资人到灵巧手操盘者：张琦的具身智能落地账",
+   "富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-   "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-   "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
-   "Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes"
+   "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+   "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+   "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse"
   ],
   "实验室动态（近 72 小时）": [
+   "Introducing GPT‑6.3 Astra",
+   "Easing power grid congestion",
+   "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "The Open Data Behind Nemotron Models",
-   "Training the next Olmo with Google Cloud TPUs",
-   "Investing in San Francisco",
-   "Honoring human rights defenders",
-   "Additional privacy information for Australian users",
-   "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "Reconstructing molecular structures with AI",
-   "Phonon TTS now speaks 15 languages"
+   "Accurate, robust transcription for real-world audio",
+   "Training the next Olmo with Google Cloud TPUs"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "中国－印尼人工智能应用合作中心在雅加达启动",
-   "芯片元器件迎来新一轮涨价",
-   "高伟达等成立数智科技公司 含AI软件开发业务"
+   "亨通光电在江苏成立光芯互联科技公司 注册资本2亿",
+   "ETF收盘解读 | 震荡反弹，食品与半导体领涨",
+   "华润微(688396.SH)：公司的硅基及第三代半导体功率器件、驱动及控制芯片等产品可应用于数据中心",
+   "光智科技：公司红外产品及系统方案可应用于机器人等前沿市场"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
-   "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
-   "sqlite-utils 4.3",
-   "Google’s new Gemini transcription models are built right into the app"
+   "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+   "Google’s SynthID Detector is checking for C2PA metadata now",
+   "Discord is ditching Electron for a new Rust-based client",
+   "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "Unpatched critical vulnerabilities in orjson",
+   "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
+   "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "Ars is looking to hire a senior AI reporter—apply if that's you!"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "全球反无人机市场规模有望增长，相关产业链企业加速布局",
-   "“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音",
-   "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
-   "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
-   "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-   "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-   "SpaceX因禁入区内有船只推迟NROL-53发射任务，计划12月11日重新发射",
-   "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
-   "Meta 宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面"
+   "开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对",
+   "团队构建 HyperScene 数据集 助力代码世界模型发展",
+   "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+   "高盛考虑将投行初级员工招聘规模削减至少10%，AI提升效率成重要因素",
+   "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+   "一高危 Windows 漏洞正被大规模利用",
+   "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...",
+   "商汤开源实时可交互数字人音视频生成模型 SenseNova Realita",
+   "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜"
   ],
-  "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Anthropic's internal Model 4's base model spontaneously invented a secret language to prevent Anthropic from reading its thoughts.",
-   "I’m doing my part…",
-   "Epic Games CEO Tim Sweeney Accuses Anthropic Of Pushing AI Safety Regulation To Stifle Competition",
-   "Google Research Teases 72.6B 4.1A MoE Model",
-   "A warning to ML researchers considering applying to Ataraxis AI [D",
-   "Hello World!!",
-   "Ditched LLM for a classification model [P",
-   "We're probably still a year away from real price drops on memory"
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "黃仁勳第三次國會聽證終於改口！英偉達海外業務大改，中美AI競爭將出現什麼變化？｜ #早安美國｜#方偉時間 12.11.2026",
+   "GPT-6.3 Astra 正式发布！Claude Model 7 与 2028 超级智能预测｜AI 日报"
   ],
   "国内 · AI / 科技 热度激增": [
-   "【自制ai动画】聊斋系列之《陆判》（上）"
+   "【自制ai动画】聊斋系列之《陆判》（上）",
+   "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】"
   ]
  }
 }
