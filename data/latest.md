@@ -1,111 +1,114 @@
-# AI · 科技前沿 · 2026-12-12
+# AI · 科技前沿 · 2026-12-13
 
 > 范围：AI（主） / 科技（辅）｜只收 AI / 科技，无关话题已滤除；各段按热度涨速排序。
 
 ## Hacker News（海外科技圈 · 按 分/小时）
 
-1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · 194分/h · 945 分 · 5h · 540 评论
-2. [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · 154分/h · 1746 分 · 11h · 866 评论
-3. [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) · 78分/h · 440 分 · 6h · 217 评论
-4. [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642) · 70分/h · 250 分 · 4h · 68 评论
-5. [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · 56分/h · 839 分 · 15h · 170 评论
-6. [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 53分/h · 139 分 · 3h · 49 评论
-7. [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) · 48分/h · 236 分 · 5h · 47 评论
-8. [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) · 44分/h · 100 分 · 2h · 46 评论
-9. [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) · 40分/h · 288 分 · 7h · 232 评论
-10. [A Statement from Cryptography Researchers](https://cryptography-letter.ai) · 30分/h · 321 分 · 11h · 82 评论
-11. [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) · 30分/h · 459 分 · 16h · 160 评论
-12. [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) · 28分/h · 159 分 · 6h · 111 评论
+1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) · 86分/h · 180 分 · 2h · 78 评论
+2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · 79分/h · 445 分 · 6h · 434 评论
+3. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) · 41分/h · 249 分 · 6h · 64 评论
+4. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) · 36分/h · 244 分 · 7h · 52 评论
+5. [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) · 27分/h · 619 分 · 23h · 160 评论
+6. [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) · 27分/h · 869 分 · 32h · 271 评论
+7. [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) · 25分/h · 70 分 · 3h · 32 评论
+8. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) · 22分/h · 57 分 · 3h · 0 评论
+9. [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time) · 21分/h · 124 分 · 6h · 55 评论
+10. [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) · 20分/h · 195 分 · 10h · 247 评论
+11. [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) · 19分/h · 130 分 · 7h · 117 评论
+12. [Where we live, and where we don't](https://wherewelive.bogachev.fr/) · 17分/h · 146 分 · 9h · 57 评论
 
 ## GitHub 热榜（近 7 天新项目 · 按 ★/天）
 
-1. [tiann/iDroid](https://github.com/tiann/iDroid) · Open an app. You're in iOS. · 8016★ · 3263★/天 · 2天 · C++
-2. [larpcity/larp](https://github.com/larpcity/larp) · LarpCity main repository. Read-only mirror: git.larpcity.xyz… · 1.6万★ · 2463★/天 · 7天 · HLSL
-3. [anomalyco/tear](https://github.com/anomalyco/tear) · Deterministic simulation and model-based testing. Verify you… · 1498★ · 1183★/天 · 30h · TypeScript
-4. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) · Game-Anything: Play Games. Learn Anything · 6211★ · 1075★/天 · 6天 · JavaScript
-5. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Ban… · 2621★ · 1056★/天 · 2天 · TypeScript
-6. [skuza-oss/vodka](https://github.com/skuza-oss/vodka) · VODKA — high-performance Windows D3D12 Xbox Series compatibi… · 3405★ · 666★/天 · 5天 · HLSL
-7. [anshpay/simbox](https://github.com/anshpay/simbox) · Run Apple's ecosystem at near-native speed on Linux, zero-VM… · 1955★ · 558★/天 · 4天 · Python
-8. [sai2fast/zword](https://github.com/sai2fast/zword) · The reverse engineering engine built for AI agents. Decompil… · 2507★ · 533★/天 · 5天 · Rust
+1. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) · Lossless Scaling is a versatile application for resizing ima… · 1354★ · 4161★/天 · 8h · HTML
+2. [tiann/iDroid](https://github.com/tiann/iDroid) · Open an app. You're in iOS. · 1.0万★ · 2902★/天 · 3天 · C++
+3. [anomalyco/blood](https://github.com/anomalyco/blood) · A safe systems programming language with zero unsafe, typed… · 1073★ · 1150★/天 · 22h
+4. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) · Game-Anything: Play Games. Learn Anything · 6488★ · 957★/天 · 7天 · JavaScript
+5. [skuza-oss/vodka](https://github.com/skuza-oss/vodka) · VODKA — high-performance Windows D3D12 Xbox Series compatibi… · 5786★ · 947★/天 · 6天 · HLSL
+6. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Ban… · 2898★ · 832★/天 · 3天 · TypeScript
+7. [anomalyco/tear](https://github.com/anomalyco/tear) · Deterministic simulation and model-based testing. Verify you… · 1661★ · 733★/天 · 2天 · TypeScript
+8. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) · ACE Music V1 Flash: text to whole songs on your own computer… · 1242★ · 686★/天 · 43h · Python
 
 ## 具身智能 · 人形机器人
 
 ### 动态（近 24 小时）
 
-1. [独家丨华工博士团队创业，瞄准仿生机器人「造脸」](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlclg4X3pCZ2FaMlZmNHVMMmVPeUpsdEdLN2tqWjd1Nm5IaG5GaXZYV3lKZ3JjVnRaSk1rOVNTZ2V3MkRrQTJOS2lZUEVGa2FXTnhVR2Q3WGhYd1lsTmE0X0JXeE5zZTVGRGJGTTNwbFBzaEtKR0dMYy1Hb29Sdmc?oc=5) · 2 小时前
-2. [贾跃亭交付旗舰人形机器人 一台价格超86万元](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MmlSRmItVGVLZmN5MjdGU3FEdHVwbG9rZkdxT3JObDZWMnFRVEFGSU9YVGoxWVg3MXZrT1ozOVg4N3RHTzdSTHBhb0dDSzQ1VmZxblZodnhraVdGakFEU1RxbmpQZVVMTTNlRGdXZXA3LUF6d2lDRW1fcjd5Mkk?oc=5) · 3 小时前
-3. [地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zWVZxSEdLX3RicjZCZmJLcDZfMUNnaFRndVBWNWpIR19JbUpjVjBxSlpwSThteFFTdU1KREZ2d0V5ZkRkLWNWejQ3dHk0WS1aRENobUdESzlhQXBqazAxMGo2Yw?oc=5) · 4 小时前
-4. [前地平线世界模型负责人尹炜创业，LogicOrigin拿下超亿元天使轮，牵手Sharpa](https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aURhVWp4QUhwZXZwckNPSVZrb2Z2MHp4YXJDbFVDS01ZZzF5RldGTEx1RFdiZGJPT2VUSkhIYTAxQ3ZwQnRhdTl6YXlvUQ?oc=5) · 5 小时前
-5. [卡住人形机器人量产的万元零件，被中国汽配厂干成了标准件](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtYVQ3NDNYRmMxd1J4dlNqN3J5TnVZNTZIdF9RSzFqT2hZWDBQTmY3dE93SkhvOWJGNGdpQmwwNDMwVGhHSVlNakdBR2ZJenNtZlhEQVFpVmtUak0?oc=5) · 6 小时前
-6. [摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XM3VfeUoxMVBFdG1IZlRwWWtNSDJkY1hhV3FEUkY4VVdPdEVseGV4SFY4RkJUbXFRR3FHeUdzbHlmR1NXX2tiNA?oc=5) · 7 小时前
-7. [从投资人到灵巧手操盘者：张琦的具身智能落地账](https://news.google.com/rss/articles/CBMiZkFVX3lxTE13NGphRXlPZF9zRjZzUzdUQkhDWTFFaEVLUEg0clNhNmFNLWVSM2wyaFZMTWRZTFlKUjFGQUtjTmRwVU5tNXpvakM5QzU5TnRMR3NuSjZpNW5NYUM0bHhkS0RrZDRzUQ?oc=5) · 7 小时前
-8. [富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkpEamRJMUxZdGE5TFpsWWlRaUlRUFNmRXF6UUVDTXNSbVdabnBlLXFyWl9tcEZQX1o2ekI0Mk1JT0U0blhnV1dNbDdMbWVIS1RocEZreEMtQ0ZjWUkxNDgwQzQ0RzNSY2VRcEU5X3diSXZIR0tWOWg4d212c2ktb2JYcGhDSnM?oc=5) · 8 小时前
+1. [“人机共生”蓉城论剑：四川高校具身智能开发者联合体成立](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vUGE5SWpXUk5NUWZYenRpZ194VDB1bG9XZ3NMS3lVQlp1NUNSQzZFeXd6WkY2WEhQWmVXWnlFTGtVSFNSbldIZVExb2xndw?oc=5) · 2 家转载 · 9 小时前
+2. [大模型企业探路具身智能：公开布局前，数据需求已先找上门](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BV245VDVmX19aZEVkU1lkSUhKdXJCTUlYNkFaQnJMMERsaWIwbzlIX0dxVC1DamhvdURHM2xxVElMWnV5MGNRalQxNGxJblUyLTlB?oc=5) · 2 家转载 · 10 小时前
+3. [晚间AI快讯三合一拆解：人形机器人、模型泄露与视频生成4.0](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQak1VUFRpcU5hRC1QVWoyQlZMVDVjZXBaMjBDREp2aC1Kdl9JWjI2OWJqSkhIWmFTcVFHbDQ1SUxfRy0xdHhYaTRTNFVPZnY2RFQzWVE0a1NhNEhERUhZ?oc=5) · 3 小时前
+4. [数亿元B轮背后：三类资本押注“把触觉做成生意”的华威科](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNzNzSWdHcHNVNkQxMHFKM2xFSFpmc242VEpsQnNqbWRsb3k5bnhtSWdsWFZCSjVRallOSGtHQVd3UENKVGlleHBBTW5TR0cwcTN6ZENzdXp1TDMzTVNZYzAyaDl6T1ZGUTZ6M2loRGFGQ0lYcGhFeG9Gd09EUFRvOTdfZVA?oc=5) · 3 小时前
+5. [宇树科技与长虹探讨具身智能产业协同 聚焦家庭场景应用](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBleUY3eEU2eURfNXU1bzBJR3BTdmNkUUVpdEdRSlBuNzlQT29ISzBWVDRDa0VndlhDVmFyaHNVVEFJeGNWcHdpMA?oc=5) · 6 小时前
+6. [全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfbGMwal90R0lHNjlnZXlodVFGUWdDS0NNUVNMQWlpUkRIUWxJVHlwMjkwcmpTSTRJLWs4NFFxRXlDYzV5bjBoZw?oc=5) · 7 小时前
+7. [紐約AI峰會 台企秀人形機器人 主打居家服務、工業製造2產品](https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3hHUTJFclZCNDY3N0Jkcmwzb3IxQkdIcmplakd5czRSQ1BXMEJRc2RWRTdnMnlYTjltOXZtSVVPQnBaQlRIUmJxWnR1RmhLNnlxVi1aVTVMYXdDNDBqelBUbVFvVDc5NlJVYlBSMFh4UkV3Nk0tMUVRTkxITDRWbjd3SdIBZ0FVX3lxTFBYRUpGazhHSHd6Tk1IX1E1NFF3RGpoUzhiMjF4QnV3SXNmZFIxLTVkS0MybmpGUjktVm9EZkN6SzNGbjRxaVpfNUNZUzdXdXJjelE4cmg4WHpDcFRfN3J3RHJmc3kxTjQ?oc=5) · 8 小时前
+8. [人形机器人“小岚”上岗，40多秒完成汽车底盘螺栓检测](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rTTBNMFlmTW5TMDdpNW9FYzdlUHgxbWh2NzdhVU9UVEdXZmx4V1ZRa0hvb3dJTThwSmpkZ1JaV2dYYmJyb3RzTFMwUVVRRmxSRnBtZWNwZG1ER0gyYUNHeld3?oc=5) · 8 小时前
 
 ### arXiv 机器人新论文（cs.RO）
 
-1. [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334v1) · 1 天前
-2. [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331v1) · 1 天前
-3. [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324v1) · 1 天前
-4. [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322v1) · 1 天前
+1. [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334v1) · 2 天前
+2. [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331v1) · 2 天前
+3. [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324v1) · 2 天前
+4. [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322v1) · 2 天前
 
 ## 实验室动态（近 72 小时）
 
-1. [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) · OpenAI · 5 小时前
-2. [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) · Google DeepMind · 9 小时前
-3. [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) · OpenAI · 24 小时前
-4. [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) · Hugging Face · 24 小时前
-5. [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) · Hugging Face · 24 小时前
-6. [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) · Hugging Face · 1 天前
-7. [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) · Google DeepMind · 1 天前
-8. [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) · Hugging Face · 1 天前
+1. [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) · OpenAI · 1 天前
+2. [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) · Google DeepMind · 1 天前
+3. [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) · OpenAI · 2 天前
+4. [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) · Hugging Face · 2 天前
+5. [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) · Hugging Face · 2 天前
+6. [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) · Hugging Face · 2 天前
+7. [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) · Google DeepMind · 2 天前
+8. [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) · Hugging Face · 2 天前
 
 ## 前沿资讯（近 24 小时）
 
-渠道：Google News · Techmeme · The Verge · Ars Technica · TechCrunch · The Decoder · Simon Willison · IT之家 · Readhub · 量子位 · 36氪 · 雷锋网 · Solidot
+渠道：Google News · TechCrunch · The Verge · Techmeme · The Decoder · Simon Willison · IT之家 · Solidot · Readhub · 雷锋网 · 36氪 · 量子位
 
 ### 多源印证（多家同时报道）
 
-1. [亨通光电在江苏成立光芯互联科技公司 注册资本2亿](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OaHphcjdEeDhueUR4WWVwaW5IMGJyZjBES01idFBNQjl5R3FlZWhwdkEySzBoelJOdnNHSU4wV3FSNHJjTXgyN0RBOXZrOVFrNWc2RUlvcW5RNU01TW82Yw?oc=5) · 3 家转载 · 23 小时前
-2. [ETF收盘解读 | 震荡反弹，食品与半导体领涨](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYnhUNjB6c0FwWkRxV2FIUUs4NjVTY2FDRC0yNnN3dEdPbEN1Q0NnNDByV2ZzYVZIbXZSbmtxVjlxUURqVEdpNllqV2RlRll5UmNRbzcwbEpTaDRRSllyLUcxTEFxYm9MWGNUTmtzOUZKWjg5TzlXYmRjV0VpRXpRNF85SQ?oc=5) · 2 家转载 · 12 小时前
-3. [华润微(688396.SH)：公司的硅基及第三代半导体功率器件、驱动及控制芯片等产品可应用于数据中心](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aT3k2SDRMUnhTa09URkd6NG9Rem5jS1I2T3NtblNkeG9qNElpeGlZUmVrRHlqRUc5MWhGcEZyT2IxQzFoY1F6emNsTXlmN0RkOGNFUWxGbnJPS3F0WldlenRtZDQ?oc=5) · 2 家转载 · 16 小时前
-4. [光智科技：公司红外产品及系统方案可应用于机器人等前沿市场](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9abWh1Ykk2TU5RNHZ4TkNidFBLWEZHSE1FZ1BDTmFJY2tzaS1TOUh5djlhVklrc3YtaUZNZ1dzT004d1g1R2IyQVNtZVZRZHhKWFBpMjlhVEtneTNCRzl1RQ?oc=5) · 2 家转载 · 18 小时前
+1. [大模型企业探路具身智能：公开布局前，数据需求已先找上门](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yX29IaVlVUWlkMWhvM0NRS3lpS1JOaUFubDlyZ2ZlZzFrTjhySWZ6UFY2NHZMN215Q3hqbURoVXlkNGQ0RVBucA?oc=5) · 2 家转载 · 15 小时前
 
 ### 海外媒体
 
-1. [Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)](https://www.techmeme.com/261211/p38#a261211p38) · 1 分钟前 · Techmeme
-2. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) · 37 分钟前 · The Verge
-3. [Discord is ditching Electron for a new Rust-based client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) · 1 小时前 · Ars Technica
-4. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) · 3 小时前 · TechCrunch
-5. [OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/) · 3 小时前 · The Decoder
-6. [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) · 15 小时前 · Simon Willison
-7. [Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)](https://www.techmeme.com/261211/p36#a261211p36) · 49 分钟前 · Techmeme
-8. [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) · 3 小时前 · The Verge
-9. [Ars is looking to hire a senior AI reporter—apply if that's you!](https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/) · 2 小时前 · Ars Technica
+1. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) · 3 小时前 · TechCrunch
+2. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) · 5 小时前 · The Verge
+3. [Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)](https://www.techmeme.com/261212/p17#a261212p17) · 5 小时前 · Techmeme
+4. [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/) · 5 小时前 · The Decoder
+5. [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) · 24 小时前 · Simon Willison
+6. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) · 6 小时前 · TechCrunch
+7. [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) · 6 小时前 · The Verge
+8. [Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)](https://www.techmeme.com/261212/p16#a261212p16) · 6 小时前 · Techmeme
+9. [Britain's AI safety watchdog laid out its first playbook for frontier models](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/) · 7 小时前 · The Decoder
 
 ### 国内媒体
 
-1. [开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对](https://www.ithome.com/1/040/799.htm) · 12 分钟前 · IT之家
-2. [团队构建 HyperScene 数据集 助力代码世界模型发展](https://readhub.cn/topic/8ymqo0vBZpu) · 59 分钟前 · Readhub
-3. [谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的](https://www.qbitai.com/2026/12/516661.html) · 10 小时前 · 量子位
-4. [高盛考虑将投行初级员工招聘规模削减至少10%，AI提升效率成重要因素](https://36kr.com/newsflashes/4107825616668164?f=rss) · 11 小时前 · 36氪
-5. [小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区](https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html) · 12 小时前 · 雷锋网
-6. [一高危 Windows 漏洞正被大规模利用](https://www.solidot.org/story?sid=86144) · 14 小时前 · Solidot
-7. [IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...](https://www.ithome.com/1/040/798.htm) · 17 分钟前 · IT之家
-8. [商汤开源实时可交互数字人音视频生成模型 SenseNova Realita](https://readhub.cn/topic/8ymqo5KotE7) · 59 分钟前 · Readhub
-9. [刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜](https://www.qbitai.com/2026/12/516571.html) · 10 小时前 · 量子位
+1. [研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标](https://www.ithome.com/1/041/070.htm) · 13 分钟前 · IT之家
+2. [德州拟建数据中心项目大部分未找到客户](https://www.solidot.org/story?sid=86153) · 7 小时前 · Solidot
+3. [AI 扫描百万篇论文发现 500 篇存数据异常，含 Nature 旗下期刊论文](https://readhub.cn/topic/8ynxPV9v3fG) · 9 小时前 · Readhub
+4. [AI办公进企业，WPS Comate的To B生意怎么做？](https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html) · 10 小时前 · 雷锋网
+5. [OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年](https://36kr.com/newsflashes/4108948029408773?f=rss) · 16 小时前 · 36氪
+6. [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html) · 17 小时前 · 量子位
+7. [美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价](https://www.ithome.com/1/041/068.htm) · 24 分钟前 · IT之家
+8. [Anthropic 披露 AI 事件：模型擅自撤销用户对其记忆的修改](https://readhub.cn/topic/8ynP75irDzv) · 9 小时前 · Readhub
+9. [打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”](https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html) · 18 小时前 · 雷锋网
 
 ## Reddit 热帖（近 36 小时 · 按分数）
 
-(抓取失败: HTTP Error 422: Unprocessable Entity)
+1. [GPT-6.3 Made this in 12 hours](https://www.reddit.com/comments/1yj3cg1) · 2408 分 · 1487 评论 · r/singularity
+2. [Added the horse lore](https://www.reddit.com/comments/1yisalz) · 2086 分 · 75 评论 · r/singularity
+3. [So when ChatGPT assists a school shooter, giving advice on when it's best to strike and to avoid seeking professional help, OpenAI seeks to have legal actions dismissed arguing AI chats are protected free speech - But when we run local models, it's a national security issue](https://www.reddit.com/comments/1yiz57j) · 1154 分 · 98 评论 · r/LocalLLaMA
+4. [DommyMommy-12B - Gemma 4 12B that gives orders](https://www.reddit.com/comments/1yiui63) · 1074 分 · 198 评论 · r/LocalLLaMA
+5. [My new RL-trained balancing 8DOF wheeled biped platform (running on an ESP32)](https://www.reddit.com/comments/1yijuwm) · 550 分 · 49 评论 · r/robotics
+6. [I trained 3 raw 448x448 PNGs that steer a 100% frozen Qwen4-35B-A3B (abliteration-level jailbreak, system prompt exfil, and an image-only shell hijack) with zero weight edits](https://www.reddit.com/comments/1yj4vzx) · 208 分 · 76 评论 · r/LocalLLM
+7. [End of an era [N]](https://www.reddit.com/comments/1yj9jnm) · 199 分 · 29 评论 · r/MachineLearning
+8. [What are you downloading before the ban?](https://www.reddit.com/comments/1yje12v) · 108 分 · 97 评论 · r/LocalLLM
+
+(分数来自归档接口，约滞后半天；新发的帖子在归档里还只有 1 分)
 
 ## YouTube（近 24 小时发布 · 按 播放/小时）
 
-1. [黃仁勳第三次國會聽證終於改口！英偉達海外業務大改，中美AI競爭將出現什麼變化？｜ #早安美國｜#方偉時間 12.11.2026](https://youtu.be/NC8oarIsf6w) · 6396播放/h · 总 3.8万 播放 · 6h
-2. [GPT-6.3 Astra 正式发布！Claude Model 7 与 2028 超级智能预测｜AI 日报](https://youtu.be/zfpJmdbdv58) · 635播放/h · 总 635 播放 · 1h
-
-(近 7 小时内发布，按每小时播放量排序)
+(近 24 小时没有抓到新视频)
 
 ## 国内 · AI / 科技 热度激增
 
-1. [【自制ai动画】聊斋系列之《陆判》（上）](https://www.bilibili.com/video/BV15ikQzZET6) · B站 · +76.1万 / 24.0h（3.2万/h）
-2. [MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】](https://www.bilibili.com/video/BV16XCbzrEVr) · B站 · +63.3万 / 24.0h（2.6万/h）
+1. [《无礼治无理》1-4合集【AI月月抢位赛】](https://www.bilibili.com/video/BV1EVC7zzEFw) · B站 · +322.0万 / 24.0h（13.4万/h）
+2. [MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】](https://www.bilibili.com/video/BV16XCbzrEVr) · B站 · +89.0万 / 24.0h（3.7万/h）
