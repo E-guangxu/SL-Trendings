@@ -1,39 +1,39 @@
 {
- "updated": "12-13 07:50:45",
+ "updated": "12-14 07:50:40",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
+   "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "AI is writing the equivalent of the public internet every 15 days",
+   "First steps on a new server",
+   "Global Azure Outage",
+   "Ask HN: What are you optimistic about?",
+   "Ask HN: What are you working on? (December 2026)",
+   "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "Google Fi adds Verizon as a second 5G network",
+   "Disappearing White Christmas",
    "I found re-used images in Alzheimer's papers",
-   "The abc conjecture [pdf",
-   "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "How Diplomats See the World",
-   "Stop the STOP CSAM Act",
-   "OpenAI reportedly sees major revenue slowdown",
-   "Zinc: An OCaml Bytecode CPU on FPGA",
-   "QEMU is wasting your time",
-   "Ask HN: What are your favorite niche books?",
-   "Critical security update in Home Assistant 2026.12.2",
-   "Where we live, and where we don't"
+   "Native macOS on OnePlus Pad 2 Pro",
+   "Deterministic BitTorrent Infohashes for Open-Weight Models"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "MeshInfiltratorGuide/Lossless-Scaling-2026",
    "tiann/iDroid",
    "anomalyco/blood",
-   "HKUDS/Game-Anything",
-   "skuza-oss/vodka",
+   "ACE-Music/ACE-Music-V1-Flash",
    "Misakago/langcore-live2d-studio",
+   "anshpay/simbox",
+   "petergpt/cpp-3d-styles",
    "anomalyco/tear",
-   "ACE-Music/ACE-Music-V1-Flash"
+   "huami1314/Facet"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "“人机共生”蓉城论剑：四川高校具身智能开发者联合体成立",
-   "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
-   "晚间AI快讯三合一拆解：人形机器人、模型泄露与视频生成4.0",
-   "数亿元B轮背后：三类资本押注“把触觉做成生意”的华威科",
-   "宇树科技与长虹探讨具身智能产业协同 聚焦家庭场景应用",
-   "全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张",
-   "紐約AI峰會 台企秀人形機器人 主打居家服務、工業製造2產品",
-   "人形机器人“小岚”上岗，40多秒完成汽车底盘螺栓检测"
+   "GPT-6不是具身智能落地路径 12月9日的银河通用2026全球生态大会期间，银河通用机器人创始人兼CTO王鹤谈到了GPT-6 Astra对具身模型的影响。 他表示，GPT-6 Astra通用性很强，但显然不是具身智能落地的途径。他们们想靠写代码进入具身，方向从一开始就反了",
+   "传感器赋能具身智能：机器人如何拥有“感官神经”？",
+   "[一键看个股",
+   "【国际动态】告别“恐怖谷”！LG Display 官宣 CES 2027 首发人形机器人专属显示屏：8英寸裸眼3D光场屏+眼球追踪",
+   "【产业观察】中国厂商包揽全球前五！2026 年 Q3 全球人形机器人出货破 1.6 万台：智元 28.8% 夺冠，宇树 26.1% 居次",
+   "国金证券:《机械行业研究周报：看好海工产业链，关注人形机器人、核聚变机遇》",
+   "12月14日下周热点题材周报：大消费与科技股未来走势解析！ ​",
+   "具身智能“成人礼”：“新技术浪潮都有命中注定的周期”"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
@@ -43,52 +43,52 @@
   ],
   "实验室动态（近 72 小时）": [
    "Introducing GPT‑6.3 Astra",
-   "Easing power grid congestion",
-   "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "The Open Data Behind Nemotron Models",
-   "Accurate, robust transcription for real-world audio",
-   "Training the next Olmo with Google Cloud TPUs"
+   "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "大模型企业探路具身智能：公开布局前，数据需求已先找上门"
+   "金融时报：受制裁俄金融科技公司A7旗下169个钱包在2025年六个月内流入104亿美元USDT"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Google may have paused its work with data labeling startup Mercor",
-   "Researchers derailed AI cyberattacks with video games",
-   "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
-   "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "OpenAI’s new water and power numbers are missing the big picture",
-   "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
-   "Britain's AI safety watchdog laid out its first playbook for frontier models"
+   "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+   "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "In 2027, Apple could launch smart glasses and so many iPhones",
+   "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+   "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "Claude users’ biggest request is AI safety",
+   "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
-   "德州拟建数据中心项目大部分未找到客户",
-   "AI 扫描百万篇论文发现 500 篇存数据异常，含 Nature 旗下期刊论文",
-   "AI办公进企业，WPS Comate的To B生意怎么做？",
-   "OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年",
-   "Qwen-SVG离大谱，连声音都能Coding了",
-   "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
-   "Anthropic 披露 AI 事件：模型擅自撤销用户对其记忆的修改",
-   "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”"
+   "“算力金属”价格涨跌不一，多因素影响未来走势",
+   "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
+   "OpenAI 发布 12 篇数学手稿 涉及 abc 猜想与扩展黎曼猜想",
+   "2026年度AI十大趋势发布｜量子位智库",
+   "OpenAI 发布扩展黎曼猜想证明",
+   "中信建投：脑机接口临床进展和技术突破加速，看好行业投资机会",
+   "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
+   "Anthropic CEO 遇重大决策会向自己养的马倾诉梳理思路",
+   "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "GPT-6.3 Made this in 12 hours",
-   "Added the horse lore",
-   "So when ChatGPT assists a school shooter, giving advice on when it's best to strike and to avoid seeking professional help, OpenAI seeks to have legal actions dismissed arguing AI chats are protected free speech - But when we run local models, it's a national security issue",
-   "DommyMommy-12B - Gemma 4 12B that gives orders",
-   "My new RL-trained balancing 8DOF wheeled biped platform (running on an ESP32)",
-   "I trained 3 raw 448x448 PNGs that steer a 100% frozen Qwen4-35B-A3B (abliteration-level jailbreak, system prompt exfil, and an image-only shell hijack) with zero weight edits",
+   "Current state of things",
+   "GPT 6.3 Astra + Unreal + Blender + fal, made in 18 hours by @kevin_t_ngo",
+   "gpt 6.3 astra recreates a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia",
+   "Hundreds of machine learning papers caught using MATLAB, R or Python's Randn() function to generate experimental data. \"Training loss curve was a print out of pseudo-random values\" \"Entire 'industrial dataset' of randomly generated value\" [D",
+   "If you needed any more reason to not use Ollama",
    "End of an era [N",
-   "What are you downloading before the ban?"
+   "Claude sabotages local LLM",
+   "If you're ever bored, just ask Qwen4 to make ASCII art and watch it think."
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "《每日速报·日间合集》2026-12-13｜硅谷科技+长寿前沿+移民速报"
   ],
   "国内 · AI / 科技 热度激增": [
    "《无礼治无理》1-4合集【AI月月抢位赛】",
-   "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】"
+   "《猫咪代码解析》",
+   "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】"
   ]
  }
 }
