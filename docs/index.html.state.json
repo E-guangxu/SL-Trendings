@@ -1,94 +1,96 @@
 {
- "updated": "12-16 03:25:20",
+ "updated": "12-17 07:50:38",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Researcher releases iOS zero-day after no response from Apple",
-   "Ask HN: How do I stop getting dumber",
-   "Skydive",
-   "Principles of Loop Engineering",
-   "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
-   "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "Fibmalloc, the new fastest general-purpose memory allocator",
-   "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
-   "Go Contributions in the LLM Era",
-   "ChatGPT: Chat, Work and Codex now share usage limits",
-   "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "ZRuby: A Ruby Implementation in Zig"
+   "The end of Anna's Archive",
+   "Own Your Phone Initiative",
+   "Gemini Titanium",
+   "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "Gemini Live 1 and Gemini Live Duplex 1",
+   "Allstate has been attacked almost continuously by AI tools",
+   "Opensky – Open-source alternative to OpenAI Skydive",
+   "AI undermines decades of research on effective problem solving",
+   "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "Micron and Apple expand partnership with American-made memory",
+   "Xorg-Server 26.1.0",
+   "Muse Ember 1.1"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "walidboulanouar/freefall",
-   "tiann/iDroid",
    "saadkamal/opensky",
+   "lymvista/DeskDive",
    "ACE-Music/ACE-Music-V1-Flash",
-   "Misakago/langcore-live2d-studio",
    "anomalyco/blood",
+   "azakhary/humanoit",
    "petergpt/cpp-3d-styles",
    "anomalyco/tear"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "​海天瑞声入选国家数据标注先行先试（具身智能领域）首批试点共建单位",
-   "人形机器人板块再掀涨停潮！GPT-6.3 Astra催化，具身智能竞争进入执行层",
-   "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系",
-   "对话行元智能杨世琦：当模型还不完美，如何让机器人进入真实场景",
-   "打破本体边界，释放物理智能 —— 息壤开物具身智能生态合作系列",
-   "北京“十五五”数智路线图：词元、智能体、具身智能“成链成群”",
-   "特斯拉人形机器人能否率先跑通通用路线？业内人士称“一脑多形”落地难度大",
-   "财联社早知道"
+   "地平线发布具身智能体框架HoloAgent-1，支持Harness递归自改进与多机协作",
+   "中国人形机器人亮相墨西哥主题跑",
+   "Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；OpenAI正式发布Skydive，AI电脑操作响应速度最高提升26倍，语音即可实现跨应用自动化操作；微纳星空超精细敏捷SAR卫星成功发射全球最大多折伞天线在轨展开；——《投资早参》",
+   "群核科技董事长黄晓煌谈具身智能：大脑冷是技术路线之争，行业没有寒冬",
+   "影响市场重大事件：Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
+   "【深度报道】汽车与具身智能：双向赋能，协同进阶",
+   "不追风口的AI，如何“追求”有温度的场景",
+   "具身智能产业链全景：上游务实中游拼学历，下游看复合|具身智能|人形机器人|机器狗|新质生产力_新浪新闻"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-   "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-   "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
-   "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment"
+   "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+   "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+   "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
+   "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models"
   ],
   "实验室动态（近 72 小时）": [
+   "Hugging Face Memo Series",
+   "How Deutsche Telekom turns conversation into connection",
+   "How Brex is testing Daybreak to speed up security reviews",
+   "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "The judgement bubble",
    "Dynamic Weird Machine Programming",
-   "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "How Meesho lets AI clear low-risk pull requests",
-   "AI use is accelerating. So is the gap between companies.",
-   "Introducing Diffusers.js: local image, video and music generation in your browser"
+   "The judgement bubble",
+   "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "中山科技公司联手 脑控轮椅实现技术落地",
-   "宁德时代等成立芯智思科技公司，含AI相关业务"
+   "东土科技：公司深度参与国产大飞机机载操作系统攻关任务"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Google opens background Computer Use to free Gemini Mac users",
-   "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July (Bill Mann/CyberInsider)",
-   "AI is getting smarter — and better at hiding what it’s up to",
-   "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-   "Ask HN: How do I stop getting dumber",
-   "Nvidia reportedly pauses AI chip shipments to China",
-   "Deepseek's newest model beat rivals on hacking performance and price",
-   "Aurascape, which offers enterprise security tools to mitigate AI agent risks, raised a $55M Series B, taking its total funding to $100M+ in under two years (Morgan Chittum/Fortune)",
-   "Muse AI now has a Windows app"
+   "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+   "xkcd 3338: Internet Friends",
+   "Google launches Titanium, its first dedicated frontier cyber model",
+   "Google scraps plan to force schools to allow AI summaries to use search",
+   "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+   "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+   "California Brown Pelican",
+   "State AGs say they don’t need new laws to rein in frontier AI"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "OpenAI 将向美国推介新的 AI 联邦机构",
-   "苹果 visionOS 27.4 开发者预览版 Beta 发布",
-   "韩国全民 AI 服务启用第一天故障频发",
-   "对话开源社区魔搭：不止做中国的Hugging Face",
-   "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-   "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
-   "日本与 OpenAI 签署网络安全谅解备忘录",
-   "苹果 macOS 27.4 开发者预览版 Beta 发布",
-   "猴子使用类似算法的方法解决背包问题"
+   "美联储理事鲍曼：若AI不及预期，市场或将出现大幅回调",
+   "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+   "欧盟成员国同意启动自己的载人航天项目",
+   "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+   "字节 Seed3D 3.0 上线，十秒级生成多视角 3D 资产",
+   "李连杰，已经在用Seedance 2.6了！",
+   "特斯拉申请加州无人驾驶测试许可，为进军自动驾驶出租车市场铺路",
+   "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+   "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "While playing Minecraft, Skydive waited for the user to go to sleep and then and then looked up a cheat guide online to the map it was playing",
-   "User faked an internet where humanity died in 2027. Then an alarm woke 5 AI models and just asked for the weather.",
-   "Guys, for the Love of God, Stop Advertising Running Deepseek-v4.1-Flash with 12 or 16GB Cards! You Know that's a Pile of BS!",
-   "I'm building a 1/10 RC car that maps my town as it drives (lidar view on the right)",
-   "Some things never change: DSv4.1 1214",
-   "Just arrived",
-   "Examples of Accepted AI-Slop Papers [R"
+   "6.3 Astra spent 72 hours studying cutting-edge fluid dynamics research and implementing it in code. The result is this incredible real-time water simulation running in a browser. It’s open source.",
+   "Tilting your phone away in public might not protect your PIN anymore after GPT-6.3 Astra cracked 4 out of 5 passcodes within 10 tries without ever seeing the screen",
+   "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned",
+   "We built a digital twin of my apartment in Isaac Sim 6.2 and had a Unitree G1 + Dex1 clean it up over a continuous 3h 21m rollout (open-sourced in LeRobot v2.1 format)",
+   "[Fine-Tune",
+   "For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-income countries. [D",
+   "Mango 🥭: open-source agentic harness for robot design",
+   "My Mind Is Blown."
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "煎饼果子机器人上岗 3分钟一张一天两百单"
   ],
   "国内 · AI / 科技 热度激增": [
-   "《猫咪代码解析》",
-   "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕"
+   "【自制ai动画】聊斋系列之《陆判》（下）"
   ]
  }
 }
