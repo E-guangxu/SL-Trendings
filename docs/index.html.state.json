@@ -1,96 +1,95 @@
 {
- "updated": "12-17 07:50:38",
+ "updated": "12-18 07:50:38",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "The end of Anna's Archive",
-   "Own Your Phone Initiative",
-   "Gemini Titanium",
-   "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-   "Gemini Live 1 and Gemini Live Duplex 1",
-   "Allstate has been attacked almost continuously by AI tools",
-   "Opensky – Open-source alternative to OpenAI Skydive",
-   "AI undermines decades of research on effective problem solving",
-   "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-   "Micron and Apple expand partnership with American-made memory",
-   "Xorg-Server 26.1.0",
-   "Muse Ember 1.1"
+   "Mistral 5 Nano and Flash",
+   "Bill C-22's passage is a generational mistake",
+   "Goodbye Electron: Native desktop and web on Rune",
+   "Pangram Bounty Claimed",
+   "Keycloak authentication bypass/account takeover vulnerability",
+   "Claude Conjectures",
+   "Ask HN: Google disabled my company's billing mail out of the blue",
+   "Internet Friends",
+   "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "1Password autofill leaked name, email and partial card numbers",
+   "Magnolia, a free post-quantum CA operated in Europe",
+   "Go 1.28 Release Candidate is released"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "walidboulanouar/freefall",
    "saadkamal/opensky",
+   "SirilLM/siri-llm",
    "lymvista/DeskDive",
-   "ACE-Music/ACE-Music-V1-Flash",
-   "anomalyco/blood",
    "azakhary/humanoit",
-   "petergpt/cpp-3d-styles",
-   "anomalyco/tear"
+   "xzx34/PaperDraw",
+   "ACE-Music/ACE-Music-V1-Flash",
+   "TiElixir/blender-anything"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "地平线发布具身智能体框架HoloAgent-1，支持Harness递归自改进与多机协作",
-   "中国人形机器人亮相墨西哥主题跑",
-   "Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；OpenAI正式发布Skydive，AI电脑操作响应速度最高提升26倍，语音即可实现跨应用自动化操作；微纳星空超精细敏捷SAR卫星成功发射全球最大多折伞天线在轨展开；——《投资早参》",
-   "群核科技董事长黄晓煌谈具身智能：大脑冷是技术路线之争，行业没有寒冬",
-   "影响市场重大事件：Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
-   "【深度报道】汽车与具身智能：双向赋能，协同进阶",
-   "不追风口的AI，如何“追求”有温度的场景",
-   "具身智能产业链全景：上游务实中游拼学历，下游看复合|具身智能|人形机器人|机器狗|新质生产力_新浪新闻"
+   "DeepSeek入股具身智能公司理格万物",
+   "太科幻，机器人自我“复制”，明天见！（附股）",
+   "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了",
+   "机器人世界杯开赛首日：绿茵场比身手，算法里拼内功",
+   "《天津经开区“人工智能+制造”发展报告》在京发布",
+   "人形机器人板块持续活跃 电力板块走弱 | 板块牛熊榜",
+   "96%的成功率，无法告诉你人形机器人什么？",
+   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-   "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-   "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
-   "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models"
+   "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+   "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+   "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+   "Act to See: Evolving Articulated Memory for Vision-Language Manipulation"
   ],
   "实验室动态（近 72 小时）": [
-   "Hugging Face Memo Series",
-   "How Deutsche Telekom turns conversation into connection",
-   "How Brex is testing Daybreak to speed up security reviews",
-   "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "Dynamic Weird Machine Programming",
-   "The judgement bubble",
-   "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-  ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "东土科技：公司深度参与国产大飞机机载操作系统攻关任务"
+   "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "Global post-election report",
+   "PerfectTed is making AI everyone’s advantage",
+   "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "SmolSwarm: learning to collaborate through self-distillation",
+   "Hugging Face Memo Series"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
-   "xkcd 3338: Internet Friends",
-   "Google launches Titanium, its first dedicated frontier cyber model",
-   "Google scraps plan to force schools to allow AI summaries to use search",
-   "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
-   "California Brown Pelican",
-   "State AGs say they don’t need new laws to rein in frontier AI"
+   "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+   "UK mountains in the Grand Canyon",
+   "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "Congress found a guy they’re madder at than Jensen Huang",
+   "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+   "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "Mercor acknowledges customers paused projects after security incident"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "美联储理事鲍曼：若AI不及预期，市场或将出现大幅回调",
-   "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
-   "欧盟成员国同意启动自己的载人航天项目",
-   "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
-   "字节 Seed3D 3.0 上线，十秒级生成多视角 3D 资产",
-   "李连杰，已经在用Seedance 2.6了！",
-   "特斯拉申请加州无人驾驶测试许可，为进军自动驾驶出租车市场铺路",
-   "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
-   "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元"
+   "摩根士丹利：AI融资热潮2027年或见顶",
+   "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
+   "美光科技第一财季核心数据中心营收 208.9 亿美元，预期 169.6 亿美元",
+   "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+   "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+   "Adobe 为其应用加入生成式 AI 关闭开关",
+   "美光拟在纽约州投资250亿美元建设在美首个高带宽内存先进封装基地",
+   "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+   "知识引擎 veKnow：一个聪明智能体背后的底座支撑"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "6.3 Astra spent 72 hours studying cutting-edge fluid dynamics research and implementing it in code. The result is this incredible real-time water simulation running in a browser. It’s open source.",
-   "Tilting your phone away in public might not protect your PIN anymore after GPT-6.3 Astra cracked 4 out of 5 passcodes within 10 tries without ever seeing the screen",
-   "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned",
-   "We built a digital twin of my apartment in Isaac Sim 6.2 and had a Unitree G1 + Dex1 clean it up over a continuous 3h 21m rollout (open-sourced in LeRobot v2.1 format)",
-   "[Fine-Tune",
-   "For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-income countries. [D",
-   "Mango 🥭: open-source agentic harness for robot design",
-   "My Mind Is Blown."
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "煎饼果子机器人上岗 3分钟一张一天两百单"
+   "JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud And Clear: We Do Not Need A Society Of Dependents.\"",
+   "Astra 6.3 can understand what you're trying to type, even without a keyboard",
+   "Mistral NemoChonk 95BA7B & 422BA24B",
+   "I built a robot RL framework that will run on your laptop",
+   "Chiseled models! Publishing token-efficient model series",
+   "The best cheap/open-source tools to start building robots EASILY",
+   "A fundamental limitation of Transformers: the lack of latent memory recurrence [D",
+   "ICLR decisions [D"
   ],
   "国内 · AI / 科技 热度激增": [
-   "【自制ai动画】聊斋系列之《陆判》（下）"
+   "苹果收紧Apple账户限制",
+   "英伟达美股盘前大涨",
+   "美国四州起诉OpenAI等AI企业",
+   "英伟达市值大增3520亿美元",
+   "许宏宇用Seedance创作AI短片",
+   "英伟达市值暴涨2.4万亿元"
   ]
  }
 }
