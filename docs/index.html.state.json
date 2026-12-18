@@ -1,95 +1,96 @@
 {
- "updated": "12-18 07:50:38",
+ "updated": "12-19 07:50:42",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Mistral 5 Nano and Flash",
-   "Bill C-22's passage is a generational mistake",
-   "Goodbye Electron: Native desktop and web on Rune",
-   "Pangram Bounty Claimed",
-   "Keycloak authentication bypass/account takeover vulnerability",
-   "Claude Conjectures",
-   "Ask HN: Google disabled my company's billing mail out of the blue",
-   "Internet Friends",
-   "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "1Password autofill leaked name, email and partial card numbers",
-   "Magnolia, a free post-quantum CA operated in Europe",
-   "Go 1.28 Release Candidate is released"
+   "Anna's Archive Torrent Swarm Triage",
+   "Long Live Anna's Archive",
+   "Muse Glimmer 1.5",
+   "Gemini Helium",
+   "Anthropic's Rattle Language",
+   "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "GTA VI Now Playable at 30 FPS on Linux",
+   "New versions of CockroachDB are going to be closed source",
+   "GPT‑Live‑1.2 with full-duplex video",
+   "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "Immich v4.0"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "walidboulanouar/freefall",
+   "jonathanmuller/NoModem",
    "saadkamal/opensky",
-   "SirilLM/siri-llm",
    "lymvista/DeskDive",
+   "SirilLM/siri-llm",
    "azakhary/humanoit",
    "xzx34/PaperDraw",
-   "ACE-Music/ACE-Music-V1-Flash",
-   "TiElixir/blender-anything"
+   "web-casa/divemakeup"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "DeepSeek入股具身智能公司理格万物",
-   "太科幻，机器人自我“复制”，明天见！（附股）",
-   "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了",
-   "机器人世界杯开赛首日：绿茵场比身手，算法里拼内功",
-   "《天津经开区“人工智能+制造”发展报告》在京发布",
-   "人形机器人板块持续活跃 电力板块走弱 | 板块牛熊榜",
-   "96%的成功率，无法告诉你人形机器人什么？",
-   "摩根大通预计美国人形机器人2030年产量达40万台 2035年市场规模或逼近300亿美元"
+   "九部门印发《国家人形机器人产业标准体系建设指南(2026版)》",
+   "九部门发布人形机器人产业标准体系建设指南",
+   "九部门定下百项标准 人形机器人接口统一后谁更有筹码",
+   "早报 | 具身智能标准提速 AI终端加速落地",
+   "【创源大讲堂】具身智能望远镜：概念、设计与实现",
+   "人形机器人产业标准体系建设指南出炉-证券之星",
+   "速腾聚创盘中涨超5% 拟向深圳曦元提供有关具身机器人产品及服务",
+   "被Astra逼到墙角的具身智能公司，开始反击"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-   "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-   "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
-   "Act to See: Evolving Articulated Memory for Vision-Language Manipulation"
+   "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+   "Hybrid Analytic Differentiability for Physics Simulation",
+   "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+   "WAMology: What Matters in World Action Modeling"
   ],
   "实验室动态（近 72 小时）": [
-   "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "Global post-election report",
-   "PerfectTed is making AI everyone’s advantage",
-   "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "SmolSwarm: learning to collaborate through self-distillation",
-   "Hugging Face Memo Series"
+   "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "How we built Intelligent UI in ChatGPT",
+   "Introducing GPT-Live-1.2 with full-duplex video",
+   "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "From better models to faster inference with Etched",
+   "Market beyond your means",
+   "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+  ],
+  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
+   "大模型都能建3D了，空间智能还能干什么？",
+   "东阳光药在上海成立生物医药科技公司"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
-   "UK mountains in the Grand Canyon",
-   "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "Congress found a guy they’re madder at than Jensen Huang",
-   "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
-   "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-   "Mercor acknowledges customers paused projects after security incident"
+   "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+   "ChatGPT’s Skydive voice control is now on Windows",
+   "Mom sues Google, says Gemini urged teen daughter to run away",
+   "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+   "FTC and DOJ say that reverse acquihires need to go through antitrust review"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "摩根士丹利：AI融资热潮2027年或见顶",
-   "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
-   "美光科技第一财季核心数据中心营收 208.9 亿美元，预期 169.6 亿美元",
-   "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-   "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-   "Adobe 为其应用加入生成式 AI 关闭开关",
-   "美光拟在纽约州投资250亿美元建设在美首个高带宽内存先进封装基地",
-   "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
-   "知识引擎 veKnow：一个聪明智能体背后的底座支撑"
+   "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+   "Anthropic 与 Arm 合作推进 MHS 扩展至工业自动化领域",
+   "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+   "创造奇迹！腾势Z量产电车纽北圈速第一",
+   "我国新型储能装机预计年底超1.8亿千瓦，提前一年完成目标",
+   "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+   "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+   "从「预测单结构」到「开源决策框架」：智源发布 OCDDE，揭示 AI 制药的推理时扩展潜力",
+   "Linux Mint 27 释出"
   ],
   "Reddit 热帖（近 36 小时 · 按分数）": [
-   "JD Vance States UBI Is A Terrible Idea: \"Hear Me Loud And Clear: We Do Not Need A Society Of Dependents.\"",
-   "Astra 6.3 can understand what you're trying to type, even without a keyboard",
    "Mistral NemoChonk 95BA7B & 422BA24B",
-   "I built a robot RL framework that will run on your laptop",
-   "Chiseled models! Publishing token-efficient model series",
-   "The best cheap/open-source tools to start building robots EASILY",
-   "A fundamental limitation of Transformers: the lack of latent memory recurrence [D",
-   "ICLR decisions [D"
+   "300 mathematicians petition to boycott Anthropic's Levent Alpöge; Columbia prof won't share a building with him unless he's \"behind bars\"",
+   "SkyDive already saturating the new GeoGuessr bench",
+   "llama.cpp build failed on airgapped host"
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "1218-台积电：CoWoS与先进封装更新，增持，目标价3,300新台币"
   ],
   "国内 · AI / 科技 热度激增": [
-   "苹果收紧Apple账户限制",
-   "英伟达美股盘前大涨",
-   "美国四州起诉OpenAI等AI企业",
-   "英伟达市值大增3520亿美元",
-   "许宏宇用Seedance创作AI短片",
-   "英伟达市值暴涨2.4万亿元"
+   "Anthropic砸1亿美元求科学家验AI猜想",
+   "纳指涨近2% Anthropic大涨超12%",
+   "美国为何突然愿意卖芯片给中国",
+   "我国又一重复使用火箭验证垂直起降"
   ]
  }
 }
