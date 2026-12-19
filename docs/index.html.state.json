@@ -1,39 +1,39 @@
 {
- "updated": "12-19 07:50:42",
+ "updated": "12-20 07:50:52",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Anna's Archive Torrent Swarm Triage",
-   "Long Live Anna's Archive",
-   "Muse Glimmer 1.5",
-   "Gemini Helium",
-   "Anthropic's Rattle Language",
-   "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "GTA VI Now Playable at 30 FPS on Linux",
-   "New versions of CockroachDB are going to be closed source",
-   "GPT‑Live‑1.2 with full-duplex video",
-   "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-   "Immich v4.0"
+   "MIT + NO CLAUDE License (MITNC-1.0)",
+   "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "Don't Pay Claude API Rates",
+   "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "Self-hosting your own media considered harmful according to YouTube (2025)",
+   "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+   "1Password to stop using Linux devices after fake job interview led to breach",
+   "License plate cameras appear to violate Pennsylvania law against surveillance",
+   "Brilliant computer chip Diné weaving",
+   "What code looks like when you're blind"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "walidboulanouar/freefall",
+   "the-shop/mitnc",
    "jonathanmuller/NoModem",
    "saadkamal/opensky",
-   "lymvista/DeskDive",
-   "SirilLM/siri-llm",
+   "Bndrwe/bob",
    "azakhary/humanoit",
-   "xzx34/PaperDraw",
-   "web-casa/divemakeup"
+   "lymvista/DeskDive",
+   "SirilLM/siri-llm"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "九部门印发《国家人形机器人产业标准体系建设指南(2026版)》",
-   "九部门发布人形机器人产业标准体系建设指南",
-   "九部门定下百项标准 人形机器人接口统一后谁更有筹码",
-   "早报 | 具身智能标准提速 AI终端加速落地",
-   "【创源大讲堂】具身智能望远镜：概念、设计与实现",
-   "人形机器人产业标准体系建设指南出炉-证券之星",
-   "速腾聚创盘中涨超5% 拟向深圳曦元提供有关具身机器人产品及服务",
-   "被Astra逼到墙角的具身智能公司，开始反击"
+   "北京人形发布最新款轮式人形机器人天轶3.0",
+   "端咖啡、擦桌子 北京具身智能机器人“小K”走进真实世界“打工”",
+   "人形机器人标准体系出台 专家：框架搭起来了，落地才是考验",
+   "瞄准3D场景，人形机器人落地作业一线",
+   "人形机器人标准落地 中小供应商先付整改钱",
+   "微博正文",
+   "港股募资数月后拟再上A股 珞石机器人押注具身智能",
+   "特斯拉蓄力人形机器人：数据采集视频曝光 操作员每天需步行超7小时"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
@@ -46,51 +46,43 @@
    "How we built Intelligent UI in ChatGPT",
    "Introducing GPT-Live-1.2 with full-duplex video",
    "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "From better models to faster inference with Etched",
-   "Market beyond your means",
+   "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+   "Market beyond your means",
+   "From better models to faster inference with Etched"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "大模型都能建3D了，空间智能还能干什么？",
-   "东阳光药在上海成立生物医药科技公司"
+   "王毅发布中方支持世界人工智能合作组织发展务实举措",
+   "王毅出席世界人工智能合作组织理事会全体会议",
+   "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
+   "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
-   "ChatGPT’s Skydive voice control is now on Windows",
-   "Mom sues Google, says Gemini urged teen daughter to run away",
-   "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
-   "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+   "Quoting Maciej Cegłowski",
+   "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+   "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "OpenAI's AI agents took on more research decisions while humans lost track",
+   "Our favorite Installer things of 2026",
+   "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+   "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "The year AI got better, and the backlash got worse"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
-   "Anthropic 与 Arm 合作推进 MHS 扩展至工业自动化领域",
-   "思科 CVSS 10.0 防火墙高危漏洞正被利用",
-   "创造奇迹！腾势Z量产电车纽北圈速第一",
-   "我国新型储能装机预计年底超1.8亿千瓦，提前一年完成目标",
-   "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-   "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
-   "从「预测单结构」到「开源决策框架」：智源发布 OCDDE，揭示 AI 制药的推理时扩展潜力",
-   "Linux Mint 27 释出"
-  ],
-  "Reddit 热帖（近 36 小时 · 按分数）": [
-   "Mistral NemoChonk 95BA7B & 422BA24B",
-   "300 mathematicians petition to boycott Anthropic's Levent Alpöge; Columbia prof won't share a building with him unless he's \"behind bars\"",
-   "SkyDive already saturating the new GeoGuessr bench",
-   "llama.cpp build failed on airgapped host"
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "1218-台积电：CoWoS与先进封装更新，增持，目标价3,300新台币"
+   "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+   "中国开始允许大学师生合规访问 Google 等网站",
+   "英伟达董事会首次回应黄仁勋复职：无合适继任人选",
+   "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+   "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
+   "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+   "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+   "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "Anthropic 市值首破 2 万亿美元"
   ],
   "国内 · AI / 科技 热度激增": [
-   "Anthropic砸1亿美元求科学家验AI猜想",
-   "纳指涨近2% Anthropic大涨超12%",
-   "美国为何突然愿意卖芯片给中国",
-   "我国又一重复使用火箭验证垂直起降"
+   "监控AI思考只剩3到12个月",
+   "王小羽vs羽毛球机器人",
+   "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】"
   ]
  }
 }
