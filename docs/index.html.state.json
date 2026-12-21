@@ -1,88 +1,87 @@
 {
- "updated": "12-20 07:50:52",
+ "updated": "12-21 13:18:29",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "MIT + NO CLAUDE License (MITNC-1.0)",
-   "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "Don't Pay Claude API Rates",
-   "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-   "Tell HN: LinkedIn is resorting to fraud to sell premium",
-   "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-   "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-   "1Password to stop using Linux devices after fake job interview led to breach",
-   "License plate cameras appear to violate Pennsylvania law against surveillance",
-   "Brilliant computer chip Diné weaving",
-   "What code looks like when you're blind"
+   "Goodbye, Anthropic",
+   "Block Anthropic traffic from your websites",
+   "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "Anthropic's developer backlash has officially broken a GitHub record",
+   "Anthropic to block Claude from being used to pretrain new AI models",
+   "I got a live feed of everyone's Gemini chat titles",
+   "Anthropic designed Rattle to prevent ML research",
+   "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "Ask HN: What are your predictions for 2027?",
+   "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+   "3FS: High Performance Distributed Filesystem"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "walidboulanouar/freefall",
    "the-shop/mitnc",
+   "ChipBeeRegister/Lossless-Scaling-2026",
+   "walidboulanouar/freefall",
    "jonathanmuller/NoModem",
-   "saadkamal/opensky",
    "Bndrwe/bob",
    "azakhary/humanoit",
-   "lymvista/DeskDive",
-   "SirilLM/siri-llm"
+   "khanhduytran0/3uFPSync",
+   "LEXUGE/robotic"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "北京人形发布最新款轮式人形机器人天轶3.0",
-   "端咖啡、擦桌子 北京具身智能机器人“小K”走进真实世界“打工”",
-   "人形机器人标准体系出台 专家：框架搭起来了，落地才是考验",
-   "瞄准3D场景，人形机器人落地作业一线",
-   "人形机器人标准落地 中小供应商先付整改钱",
-   "微博正文",
-   "港股募资数月后拟再上A股 珞石机器人押注具身智能",
-   "特斯拉蓄力人形机器人：数据采集视频曝光 操作员每天需步行超7小时"
+   "北京人形中试验证平台已实现“机器人造机器人”",
+   "湖北：前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业",
+   "紫光同创在具身智能又一关键落子",
+   "智元联合创始人熊彦：生态共创是人形机器人产业规模化必经之路",
+   "人形机器人板块早盘走强，机器人产业指数半日涨5.7%，机器人ETF易方达（159530）近一月合计获约28亿元净流入",
+   "北京人形机器人创新中心推出“共生计划” 未来5年投入30亿元生态扶持",
+   "九部门发布建设指南！人形机器人概念再拉升，这些概念股或受益",
+   "A股异动丨人形机器人概念股强势，浙江荣泰等多股涨停"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-   "Hybrid Analytic Differentiability for Physics Simulation",
-   "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-   "WAMology: What Matters in World Action Modeling"
+   "Walking and Running on Yielding and Fluidizing Ground",
+   "GFC: Geometry-First Corruption for Generative Imitation Learning",
+   "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+   "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation"
   ],
   "实验室动态（近 72 小时）": [
    "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "How we built Intelligent UI in ChatGPT",
-   "Introducing GPT-Live-1.2 with full-duplex video",
-   "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "Market beyond your means",
-   "From better models to faster inference with Etched"
-  ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "王毅发布中方支持世界人工智能合作组织发展务实举措",
-   "王毅出席世界人工智能合作组织理事会全体会议",
-   "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
-   "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的"
+   "Introducing GPT-Live-1.2 with full-duplex video"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Quoting Maciej Cegłowski",
-   "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
-   "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "OpenAI's AI agents took on more research decisions while humans lost track",
-   "Our favorite Installer things of 2026",
-   "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
-   "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "The year AI got better, and the backlash got worse"
+   "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+   "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+   "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+   "The year AI got better, and the backlash got worse",
+   "‘Dune’ director says ‘there’s no AI in the film’",
+   "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
-   "中国开始允许大学师生合规访问 Google 等网站",
-   "英伟达董事会首次回应黄仁勋复职：无合适继任人选",
-   "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-   "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-   "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
-   "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
-   "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-   "Anthropic 市值首破 2 万亿美元"
+   "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+   "全球首个物理AI实体数据商店在亦庄启用",
+   "Anthropic 限制 AI 研究引争议 多方发声开源社区反制",
+   "解读丨从数字世界到物理世界，手机AI还差多远？",
+   "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "修漏洞速度跑不过黑客：日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App",
+   "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务，不蹭AI概念",
+   "紫东太初开源新一代通用多模态具身基座，实现机器人「大脑」自进化与跨本体复用",
+   "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期"
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "20261221直播：再炸克里米亚大桥；最狠对华AI出口管制法案，黄仁勋会成下一个钱学森？财政缺口惊人，债务上的中国；喉舌：习近平是中国最大的资源。（20261221第2334期）",
+   "12/21/2026 (Mon) Tech Stocks Rally, Anthropic (ANT) Hits New High—Is It Still Worth Chasing?",
+   "AI模型涨价，付费意愿大增！华尔街押注AI商业化大爆发! 谷歌首要推荐股目标价375! ANT NVDA TSLA PLTR AVGO GOOG！12202026 #美股 #股票 #分析 #投資",
+   "AI周报：谷歌 Gemini Helium发布，OpenAI推出Skydive，说话控电脑!告别敲键盘点鼠标！可灵4.5与实时虚拟人齐上阵！",
+   "EP166 - AI 時代的職場新趨勢、Anthropic 大戰開源社群"
   ],
   "国内 · AI / 科技 热度激增": [
-   "监控AI思考只剩3到12个月",
-   "王小羽vs羽毛球机器人",
-   "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】"
+   "为什么字节做大众产品这么牛",
+   "京沪专线的AI浓度太高了",
+   "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
+   "特朗普说芯片产自中国台湾意味什么",
+   "为何说AI越强工具越不值钱",
+   "OpenAI智能体自行筹划婚礼被叫停"
   ]
  }
 }
