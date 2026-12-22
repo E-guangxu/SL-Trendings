@@ -1,87 +1,88 @@
 {
- "updated": "12-21 13:18:29",
+ "updated": "12-22 14:34:40",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Goodbye, Anthropic",
-   "Block Anthropic traffic from your websites",
-   "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "Anthropic's developer backlash has officially broken a GitHub record",
-   "Anthropic to block Claude from being used to pretrain new AI models",
-   "I got a live feed of everyone's Gemini chat titles",
-   "Anthropic designed Rattle to prevent ML research",
-   "EY study: 58% employees say checking the output of AI agents takes more effort",
-   "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "Ask HN: What are your predictions for 2027?",
-   "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-   "3FS: High Performance Distributed Filesystem"
+   "\"I can't give you that tokenizer\"",
+   "Opus 5.6 and Sonnet 5.6",
+   "Kimi K3.2 Flash",
+   "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+   "Upload your agent logs to accelerate open-source LLM research",
+   "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "Pi Roam",
+   "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "OpenAI Voyager",
+   "Google Antigravity on Android and iOS"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "the-shop/mitnc",
-   "ChipBeeRegister/Lossless-Scaling-2026",
-   "walidboulanouar/freefall",
    "jonathanmuller/NoModem",
    "Bndrwe/bob",
-   "azakhary/humanoit",
+   "whstudio123/ChipCell",
+   "Sudhendra/pretrain-index",
    "khanhduytran0/3uFPSync",
-   "LEXUGE/robotic"
+   "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "RitOnchain/opentick"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "北京人形中试验证平台已实现“机器人造机器人”",
-   "湖北：前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业",
-   "紫光同创在具身智能又一关键落子",
-   "智元联合创始人熊彦：生态共创是人形机器人产业规模化必经之路",
-   "人形机器人板块早盘走强，机器人产业指数半日涨5.7%，机器人ETF易方达（159530）近一月合计获约28亿元净流入",
-   "北京人形机器人创新中心推出“共生计划” 未来5年投入30亿元生态扶持",
-   "九部门发布建设指南！人形机器人概念再拉升，这些概念股或受益",
-   "A股异动丨人形机器人概念股强势，浙江荣泰等多股涨停"
+   "人形机器人概念股再度拉升，模塑科技触及涨停",
+   "人形机器人，又火了",
+   "具身智能的下一个故事：RSI正在走出实验室- AI",
+   "25万元起，具身智能SUV AIVA ME7开启预订",
+   "宇树王兴兴成功追星周杰伦 当场表态要送人形机器人",
+   "郑钦文投资具身智能公司_商业资讯",
+   "人形机器人概念股，直线涨停",
+   "人形机器人概念午后再度拉升 襄阳轴承4天2板"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "Walking and Running on Yielding and Fluidizing Ground",
-   "GFC: Geometry-First Corruption for Generative Imitation Learning",
-   "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
-   "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation"
+   "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+   "Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction",
+   "VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference",
+   "Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery"
   ],
   "实验室动态（近 72 小时）": [
-   "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "How we built Intelligent UI in ChatGPT",
-   "Introducing GPT-Live-1.2 with full-duplex video"
+   "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "Introducing OpenAI Voyager",
+   "GPT-Ada helps physicists make progress on decades-old problems",
+   "The next generation of game development",
+   "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  ],
+  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
+   "天润工业等成立科技公司，含电子元器件业务",
+   "福龙马成立新能源科技公司，含AI及机器人业务",
+   "盈新发展成立惟吾得芯科技公司 含集成电路业务"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
-   "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-   "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
-   "The year AI got better, and the backlash got worse",
-   "‘Dune’ director says ‘there’s no AI in the film’",
-   "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+   "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys)",
+   "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "Quoting Artificial Analysis",
+   "Nvidia scandal propels Congress to crack down on chip exports",
+   "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
+   "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "Anthropic debuts new models with controversial restrictions on AI research"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
-   "全球首个物理AI实体数据商店在亦庄启用",
-   "Anthropic 限制 AI 研究引争议 多方发声开源社区反制",
-   "解读丨从数字世界到物理世界，手机AI还差多远？",
-   "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-   "修漏洞速度跑不过黑客：日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App",
-   "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务，不蹭AI概念",
-   "紫东太初开源新一代通用多模态具身基座，实现机器人「大脑」自进化与跨本体复用",
-   "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期"
+   "三星推出《暗喻幻想》联名礼盒，捆绑 990 固态硬盘、P9 MicroSD Express 存储卡",
+   "仅有 6 名员工的韩国 AI 智能体初创公司 Pickle 完成 7300 万美元融资",
+   "元点机器人发布WALL·E瓦力",
+   "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+   "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
+   "AI 辅助论文中的引用错误在 2026 年显著减少",
+   "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
+   "字节 23.32 亿元获取上海徐汇区一商办地块",
+   "三星电子半导体部门下半年绩效奖金最高达月基本工资100%"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "20261221直播：再炸克里米亚大桥；最狠对华AI出口管制法案，黄仁勋会成下一个钱学森？财政缺口惊人，债务上的中国；喉舌：习近平是中国最大的资源。（20261221第2334期）",
-   "12/21/2026 (Mon) Tech Stocks Rally, Anthropic (ANT) Hits New High—Is It Still Worth Chasing?",
-   "AI模型涨价，付费意愿大增！华尔街押注AI商业化大爆发! 谷歌首要推荐股目标价375! ANT NVDA TSLA PLTR AVGO GOOG！12202026 #美股 #股票 #分析 #投資",
-   "AI周报：谷歌 Gemini Helium发布，OpenAI推出Skydive，说话控电脑!告别敲键盘点鼠标！可灵4.5与实时虚拟人齐上阵！",
-   "EP166 - AI 時代的職場新趨勢、Anthropic 大戰開源社群"
+   "AI日报：Anthropic遭抵制！Gemini Gallium新爆料，OpenAI智能体EIM1摸鱼办婚礼还意外联网，GPT-6.3 Astra造游戏"
   ],
   "国内 · AI / 科技 热度激增": [
-   "为什么字节做大众产品这么牛",
-   "京沪专线的AI浓度太高了",
-   "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
-   "特朗普说芯片产自中国台湾意味什么",
-   "为何说AI越强工具越不值钱",
-   "OpenAI智能体自行筹划婚礼被叫停"
+   "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+   "商务部批美涉芯片出口管制相关法案"
   ]
  }
 }
