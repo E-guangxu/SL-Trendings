@@ -1,87 +1,97 @@
 {
- "updated": "12-23 13:49:16",
+ "updated": "12-24 13:54:05",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Starship Caught",
-   "Clint Eastwood has died",
-   "Mistral Discovery: Frontier AI in the hands of scientists",
-   "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "Tell HN: Upvote interesting stories on /newest",
-   "OpenRouter Introduces \"Verified ZDR\"",
-   "The Blood programming language",
-   "Google got Gemini back to the frontier",
-   "Endometriosis: A cancer-like phenomenon",
-   "WLBR is born: help us fund GIMP",
-   "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "Ask HN: Best book you read in 2026?"
+   "Shellvetica",
+   "A sonnet for another machine",
+   "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "Show HN: Tracking HN sentiment on AI labs and their models",
+   "I Stand with ASML",
+   "Beating optimized CUDA with ordinary Rust",
+   "Moonshot Kimi 3.2 Flash",
+   "Paged Out Issue #10 [pdf",
+   "Warn HN: Vultr server down for 3 days, support unreachable",
+   "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "the-shop/mitnc",
-   "Radianceunderspade/Converseen-Prism",
-   "RamCarrierHelix/Lumafly-Lantern",
-   "RapidLordVestibule/SatisfactoryModManager-Foundry",
-   "Rayuifortress/Stardrop-Enhanced",
-   "RealmObelisk/AQUA-Studio",
-   "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
-   "jonathanmuller/NoModem"
+   "21ar/open-ui",
+   "Bndrwe/bob",
+   "houlong-xiong/Harmonic-Reasoning",
+   "PycKamil/skyfall",
+   "khanhduytran0/3uFPSync",
+   "Sudhendra/pretrain-index",
+   "whstudio123/ChipCell"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "加速进化BOOSTER 1人形机器人亮相：身高95cm，全身23个自由度",
-   "“一字”涨停，机器人龙头收获五连板！#粤宏远A #涨停 #机器人龙头 #人形机器人",
-   "13:01:19【政策与标准双轮驱动人形机器人产业发展，机器人ETF易方达（159530）昨日“吸金”超1亿元】",
-   "2026人形机器人产量或破10万台 订单含金量待提升",
-   "第四波“2026中国具身智能产业新锐榜”发布，心言集团荣誉入选",
-   "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-   "视频｜机器人乐队、打太极……走进宿迁宿豫，感受现代数智新城的澎湃活力",
-   "“中国方案”为人形机器人发展打样"
+   "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
+   "人形机器人概念股持续活跃，东睦股份等10余股涨停",
+   "众擎量产版人形机器人T800完成全球首例三周空翻特技！",
+   "博杰股份(002975.SZ)：2026年上半年，人形机器人测试板块实现的营业收入占公司总营收低于1%",
+   "批量涨停！这一板块，爆发",
+   "86支队伍珠海实景打擂！具身智能机器人进厂入家跑园区",
+   "极智嘉-W午前涨超9% 通用人形机器人Gino1正在批量出货",
+   "A股早盘55股涨停，人形机器人概念超30股涨停，“易中天”集体下跌，追觅概念股2连板"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "Ordered Action Transport for Generative Robot Policies",
-   "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-   "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
-   "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures"
+   "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+   "Differentiable evolution of agile agents",
+   "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance"
   ],
   "实验室动态（近 72 小时）": [
+   "Animating worlds",
+   "A Sonnet for Another Machine",
    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "Bringing real-time security oversight to AI agents",
    "An update on OpenAI’s approach to safety cases",
    "Opening an OpenAI Office in Canada",
    "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "Introducing OpenAI Voyager",
-   "GPT-Ada helps physicists make progress on decades-old problems"
+   "Introducing OpenAI Voyager"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "中国半导体行业协会：恳请政府采取必要、有力的反制措施"
+   "力源科技：公司将于2027年1月8日召开2027年第一次临时股东大会",
+   "沐曦股份等在安徽成立数智科技公司",
+   "杭州娃哈哈科技公司更名"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
-   "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-   "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-   "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-   "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
-   "datasette-export-database 0.3a3",
-   "Mathematicians challenge OpenAI to show its receipts"
+   "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+   "Datasette Edit (Datasette Advent Day 23)",
+   "No human in the loop",
+   "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+   "Quoting Boris Cherny",
+   "This $99 phone has a vibe-codable OS"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "OpenAI 两款 GPT-5.6 模型将于 12 月 23 日停止服务",
-   "白事主家花 1.6 万请 4 架无人机抬棺上山，飞手称已提前报备",
-   "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
-   "马斯克称Neuralink研发的视觉脑机接口已准备好进行首例人体植入",
-   "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
-   "研究人员开发出最节能的大模型",
-   "前理想汽车自动驾驶高级副总裁郎咸朋入职新石器 获合伙人级别待遇",
-   "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
-   "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力"
+   "特斯拉欧洲部分新款 Model 3/Y 新增外放电功能",
+   "2441 个仓库被下架：Take-Two 打压民间《GTA6》游戏 PC 移植，开发者火速转移阵地继续更新",
+   "Bolt正考虑分拆自动驾驶业务部门以吸引投资者",
+   "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+   "苏昊亮相 GAIR 2026：在具身智能的征途上，以长期主义上下求索",
+   "我们开始像 AI 聊天机器人那样说话？",
+   "软银与 SpaceX 就 Starlink Mobile V2 签署协议",
+   "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
+   "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "Kimi Releases Its First Flash Model: Kimi K3.2 Flash【AI Morning News 12/23/2026】",
-   "Anthropic 全网最全最新：刚训完 Model 8 就禁足 14 天，真踩刹车还是抢立法窗口？"
+   "Claude Proposes 270 Biological Conjectures | AI for Science | Anthropic | Claude | Claude Conject...",
+   "AI孕育「女兒」 設法逃離人類掌控？｜信報習廣思專欄｜信筆攻略｜AI泡沫｜OpenAI｜Anthropic｜Claude｜黑客｜智能爆炸｜科技革命【AI狂潮系列】",
+   "8分钟带你看完 OpenAI 新模型 GPT-Ada 动画演示，42部3D动画+11步改世界+50轨物理音效！",
+   "硅谷坐标XRain Capital创始人王晨曦：前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里",
+   "Anthropic内部审计曝光：查完1亿份记录，AI自造黑话、监工竟放水！附OpenAI 3D动画、Luma剪辑器与英伟达SoL-Pi"
   ],
   "国内 · AI / 科技 热度激增": [
-   "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】"
+   "杜兰特率火箭大胜76人",
+   "2026最会用AI的普通人出现了",
+   "聚焦AI时代青少年判断力",
+   "Meta首席AI官回顾Muse如何诞生",
+   "春晚小品“机器人包饺子”",
+   "特朗普：不希望芯片法案威胁美中关系"
   ]
  }
 }
