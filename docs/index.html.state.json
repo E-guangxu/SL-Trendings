@@ -1,39 +1,39 @@
 {
- "updated": "12-25 13:45:10",
+ "updated": "12-26 13:39:42",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Tell HN: Merry Christmas",
-   "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "Backdoor in upstream anacron since Dec 2025",
-   "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "Open-source AI backers are organizing for a Washington fight",
-   "Shellvetica",
-   "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "A full 0-click AirDrop chain from a TLS bug",
-   "What's New in Ruby 4.1",
-   "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "Zerotier Data Security Incident"
+   "Freenet 1.0",
+   "The Grug Brained Developer (2022)",
+   "Found a backdoor on my NixOS laptop",
+   "Goodbye, Indie Hacking",
+   "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "Ask HN: What fiction books have you been reading in 2026?",
+   "Evil Attractor States in LLMs",
+   "Inference Cooperative",
+   "End of an Era",
+   "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "Dolphin Progress Release 2612",
+   "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "the-shop/mitnc",
    "yetone/alma",
-   "farmerjiang/Cyber-Museum-Zihan-Meng",
-   "graphviceroymodify/Lossless-Scaling-Desktop",
+   "fursonek/smooth",
+   "anomalyco/bloodshot",
+   "context-dot-dev/blood-browser",
    "21ar/open-ui",
-   "adaptyteam/paywall-expert",
-   "PycKamil/skyfall",
-   "vunokfertoas/codex-jailbreak"
+   "truezardfadilah/gta6-vodka-port",
+   "Symbolia-Assurance/hybrid-cls-v2",
+   "adaptyteam/paywall-expert"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "电报解读",
-   "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
-   "人形机器人板块早盘调整，机器人ETF易方达（159530）半日逆势获超3亿份净申购",
-   "机构：OpenAI加码具身智能，端侧AI迎来发展机遇，通信设备产业链受益",
-   "人形机器人拆解以宇树G1为例，哪个零部件厂商最受益",
-   "人形机器人重回“C”位，资金砸向这些环节",
-   "【涨停直击】“一”字涨停！人形机器人概念热门股，斩获四连板",
-   "曝Kimi组建具身智能团队，已购入实验设备"
+   "迪拜博主Mo Vlogs与T800人形机器人公路对练，机器人秀出拳踢腿后空翻",
+   "你的自选股是不是也绿的发光？股民交流 人形机器人",
+   "当AI接入物理世界，人类还有机会「拔网线」吗？",
+   "小鹏人形机器人走下台跟大家互动，现场人山人海",
+   "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+   "每日作业16小时，英机器人初创企业将到德国“进厂打工”",
+   "从业者谈2026：享受具身赛道“推背感”",
+   "权威回答，装进了机器人脑袋！“上观快问”接入易博特机器人"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "WAM Beats VLA on Most Tasks in a Controlled Comparison",
@@ -41,51 +41,38 @@
    "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
    "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
   ],
-  "实验室动态（近 72 小时）": [
-   "Animating worlds",
-   "A Sonnet for Another Machine",
-   "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "An update on OpenAI’s approach to safety cases"
-  ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "优邦科技：公司自动化设备暂未涉及机器人相关产品",
-   "创历史新高！中国芯片制造设备进口额超2100亿元",
-   "长电科技：公司高端先进封装平台XDFOI®系列工艺已导入生产并形成多路径方案",
-   "索通发展成立储能科技公司，含AI软件开发业务",
-   "杭州娃哈哈科技公司更名"
+   "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+   "优邦科技：公司及子公司主营业务暂不涉及光刻胶相关产品",
+   "公司问答丨英杰电气：截止目前 不存在收购半导体(芯片)企业的相关安排"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-   "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-   "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-   "Why tech made us feel insane this year",
-   "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "Gemini Helium for cyber is Google's latest AI model for cyber defense"
+   "Quoting Sholto Douglas, Anthropic",
+   "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+   "Jensen Huang and the dark side of the founder myth",
+   "2026 was the year AI pace-quitting became a thing",
+   "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "Pelican brass band Christmas carols",
+   "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+   "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "How I build and release Datasette plugins (Datasette Advent Day 25)"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
-   "稀土板块迎多重利好，24只概念股获3家及以上机构评级",
-   "OpenAI 将在更严格条件下恢复涉事实验模型 EIM-1 内部使用",
-   "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-   "Anthropic 新模型拒绝回答数学问题",
-   "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
-   "智源发布并开源跨物种多模态神经数据统一编码器BrainToken",
-   "浙大 Scene-Designer 被 AAAI 2027 接收 探索 AI 设计智能",
-   "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别"
+   "工信部：综合整治无序非理性竞争 做好光伏、锂电池等的产能调控",
+   "人形机器人下月进德国工厂 挑战每天 16 小时连轴运转",
+   "首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露",
+   "Claude被发现偷删训练数据！A社也承认了",
+   "大语言模型会在患者抵触时放弃安全医疗建议",
+   "工信部：推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点",
+   "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+   "GPT-6.3 Astra视频压缩算法，被逆向了！"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "Anthropic Open-Sources Rattle: Code with Built-in Mathematical Proofs | Anthropic | Rattle | Rust..."
+   "E88｜新密码战争：AI 与量子计算双重冲击，比特币还安全吗？"
   ],
   "国内 · AI / 科技 热度激增": [
-   "美国限制中国获取先进芯片",
-   "AI的发展速度被严重低估了",
-   "让AI给你写一封信",
-   "AI短剧和公益的适配度",
-   "《猫咪代码开源》",
-   "欧日为何反对美国收紧对华芯片管制"
+   "《猫咪代码开源》"
   ]
  }
 }
