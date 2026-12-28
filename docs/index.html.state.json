@@ -1,39 +1,39 @@
 {
- "updated": "12-27 13:29:51",
+ "updated": "12-28 14:00:06",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Tell HN: Everyone is building something and no one is using anything",
-   "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "The bitter lesson of biology: Compute doesn’t always win",
-   "UK Pirate Radio – Archive of British pirate radio stations",
-   "Is buffer overflow detection already clean in Qwen3-32B?",
-   "Ask HN: How Would AI Smell?",
-   "Proxmox VE flaw lets container console users run commands as root on the host",
-   "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "Offline 2026 IRS Schedule C bank CSV categorizer",
-   "Show HN: An ESP32 Car Gauge",
-   "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
+   "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "Pulling up the ladder, locking down the future",
+   "M4 Max on Linux: up to 2.8× the battery life",
+   "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "Writing Leads to Thinking",
+   "New stool test detects 90% of colorectal cancer cases",
+   "New Collision Attacks on SHA-512",
+   "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "Asahi Linux Progress Linux 7.4",
+   "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "Ansible Galaxy down over 24 hours, no ETA for recovery"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "User-fpj/-NSFW-AI-Image-Video-Generator",
    "fursonek/smooth",
    "anomalyco/bloodshot",
    "yetone/alma",
+   "User-fpj/-NSFW-AI-Image-Video-Generator",
    "context-dot-dev/blood-browser",
-   "21ar/open-ui",
    "ThornMinister31/Lossless-Scaling-Desktop",
-   "arezoumarita2-spec/ai-image-video-generators-no-filter"
+   "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "rysana-os/ftlc"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "广西柳州：第5000台工业人形机器人下线",
-   "优必选工业人形机器人累计下线突破5000台",
-   "2026年我国人形机器人出货量占全球九成以上",
-   "2026年中国人形机器人出货量占全球九成以上",
-   "用机器人造机器人 优必选工业人形机器人突破5000台",
-   "HI BUDDY！仙工智能 BUDDY 系列人形机器人正式发布！",
-   "第5000台下线｜从产线中来，到产线中去",
-   "基模厂商入场！具身数据市场迎拐点 从“拼小时数”转向多模态与触觉"
+   "MiniMax Pocket商标获批 涉多个AI机器人产品",
+   "杭州科创集团成立具身智能股权投资基金，出资额20亿",
+   "人形机器人概念立功？炊具龙头002403逆势涨停，封单超8400万元",
+   "王兴兴的2026：穿过具身智能的迷雾",
+   "上纬新材与地中海度假集团达成战略合作 拓展具身智能文旅应用场景",
+   "优必选盘中跌超5%，工业人形机器人累计下线超5000台",
+   "智元将发布首个具身偶像NORA",
+   "优必选工业人形机器人累计下线突破5000台"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "WAM Beats VLA on Most Tasks in a Controlled Comparison",
@@ -41,37 +41,42 @@
    "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
    "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
   ],
+  "实验室动态（近 72 小时）": [
+   "Dedicated cryptanalysis safeguards for Gemini"
+  ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "抵制Anthropic！多家中国公司出手",
-   "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-   "游戏手机散热背夹怎么选？三款磁吸半导体背夹横评，199元档和27W旗舰档到底差在哪？+FAQ"
+   "成都1—11月人工智能产业规模达1950亿元 同比增长39.3%",
+   "我国境内发现针对人工智能开发环境的木马病毒",
+   "科大讯飞入股华飞元创人工智能科技公司"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-   "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "Study finds AI chatbots abandon safe medical advice when users push back",
-   "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
-   "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-   "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-   "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half"
+   "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+   "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "Publishing Git repos with a static site generator",
+   "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+   "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "Endings and Beginnings",
+   "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "苹果、伯克希尔成为AI交易对冲标的",
-   "Meta 版权诉讼文件解封：Meta AI 外链引用比例仅 0.24%",
-   "任天堂在欧洲开售 Switch 2 原装电池更换套件，玩家开始算更换成本",
-   "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-   "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息",
-   "全球最大盐穴压缩空气储能项目首台机组启动成功",
-   "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-   "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-   "全球IPO资金向AI企业集中"
+   "奇安信上线“AI攻击风险雷达”",
+   "荣耀阔折叠手机电池入网：额定值 6940mAh，消息称新机发布档期为 2-3 月",
+   "马斯克称 Grok 1.8T 芯片设计表现达或超公开前沿模型",
+   "三省堂年度词是被 AI 超越的 Gyurareru",
+   "OpenAI四季度营收增长放缓，表现落后内部预期",
+   "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+   "《科学》研究：13 个 AI 医疗模型超 80% 对话放弃安全建议",
+   "SIP系统级封装是否涉及芯片等先进封装？红相股份回应",
+   "英特尔酷睿 Ultra 9 4970K BFC 处理器现身零售商，售价 558 英镑"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "学术 AI 最新进展：Consensus 终于能和 Zotero 同步了"
+   "AI自我進化全面失控？Anthropic內部數據曝光，揭開「Model 9」的真實真相！"
   ],
   "国内 · AI / 科技 热度激增": [
-   "《猫咪代码开源》"
+   "《猫咪代码开源》",
+   "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】"
   ]
  }
 }
