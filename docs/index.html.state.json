@@ -1,82 +1,77 @@
 {
- "updated": "12-30 14:01:18",
+ "updated": "12-31 14:01:48",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Unauthorized exfiltration from a testing environment",
-   "A 26-year-old glibc bug that gives you root without a password",
-   "Why is everyone making the same game?",
-   "Europe's Electricity, Live",
-   "Ask HN: Best short but information dense books?",
-   "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "Happy 17th Birthday to Krebsonsecurity.com",
-   "ChatGPT is not your friend",
-   "1700 rave tapes uploaded to the Internet Archive",
-   "France's National Assembly website defaced",
-   "ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+   "Ladybird is now available for Windows",
+   "Request Your Claude Data",
+   "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "How LLMs work, an intuitive and visual guide",
+   "NIST – Cryptographic Algorithm Transitions",
+   "RSS is the modern web at a more sensible pace",
+   "Shrooms.md – recreational drugs for your agent",
+   "Down the USB-C rabbit hole",
+   "We live in a poorly written sci-fi movie",
+   "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "Computer, Please",
+   "Vegetables are now half as nutritious than 60 years ago"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
-   "FogTsuchikage/Lossless-Scaling-Desktop",
-   "andrew-babo/gflow4ai",
-   "fursonek/smooth",
+   "DeadInternetStudios/wet-pixels",
+   "Spynovastaple/Lossless-Scaling-Desktop",
    "anomalyco/bloodshot",
-   "yetone/alma",
    "zhinea/tinydroid",
-   "context-dot-dev/blood-browser",
-   "NarYuki/Droidmony"
+   "andrew-babo/gflow4ai",
+   "xraymemory/shrooms.md",
+   "AffPapa/Kaban",
+   "context-dot-dev/blood-browser"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "何小鹏：三到四年后 小鹏人形机器人业务将比汽车更赚钱",
-   "上海到2028年推动2万台具身智能机器人实景应用",
-   "乐享科技郭人杰：元点机器人已自建约2000平方米工厂",
-   "机器人的下一站：三智一体｜上海未来产业实录·制造赛道",
-   "韩政府率先出台人形机器人安全指南: 科学技术| 焦点新闻",
-   "何小鹏：三到四年内，人形机器人将比汽车业务更赚钱",
-   "中国“人形机器人”走进欧洲汽车工厂",
-   "人形机器人板块早盘震荡走弱，机器人ETF易方达（159530）半日逆势获超1亿份净申购"
+   "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务",
+   "材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年",
+   "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
+   "中坚科技旗下元思无界（金华）具身智能产业化项目启动",
+   "【视频】AI汽车新体验，具身智能SUV AIVA ME7 技术解码",
+   "人形机器人概念再度拉升，宁波东力、征和工业涨停",
+   "中国人形机器人产业加速发展 规模化生产成新挑战",
+   "吉利汽车开盘一度涨超3%，计划推出人形机器人EvaBot"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
-   "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-   "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-   "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels"
-  ],
-  "实验室动态（近 72 小时）": [
-   "Dedicated cryptanalysis safeguards for Gemini"
+   "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+   "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+   "Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue",
+   "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction"
   ],
   "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "京东打造六大中心 推进人工智能向善向实",
-   "建元信托接手威马汽车旗下亚太智能科技公司"
+   "AI赋能产业升级，SEAI 2027广州国际数智装备与人工智能展览会将于6月举办",
+   "AI 越聪明越需要“学会刹车”，人工智能的安全边界在哪里？",
+   "中央广播电视总台发布2027年人工智能十大趋势",
+   "神思电子等成立芯智辰行科技公司，含AI及机器人业务",
+   "大模型双雄，暴跌"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
-   "Jarvis",
-   "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
-   "Quoting Amos Wenger",
-   "We dug, we pestered, we published: our favorite scoops of 2026",
-   "A guide to Congress’ big plans for Big Tech",
-   "A federal judge rules Trump Media's Truth API, which sells \"real-time\" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)"
+   "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
+   "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "Claude’s office suite is a logical step toward workplace slopification",
+   "How to get the AI pop-ups in your Google Docs to go away",
+   "Quoting Helen Toner",
+   "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+   "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "Google’s Gemini AI code breach is being investigated by the FBI",
+   "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "宇树 Dex5-S 灵巧手开源转笔与视觉遥操新功能",
-   "169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪",
-   "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金",
-   "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-   "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-   "黑客借 AI 批量扫描企业系统 金融信息安全需求升温",
-   "无需密码、直接拿下最高权限：潜伏 Linux 长达 26 年的高危漏洞曝光",
-   "超声电子：公司印制板产品可应用于低空卫星领域",
-   "主流媒体的评论版面出现越来越多的 AI 生成内容"
-  ],
-  "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "AI日报：Grok 4.8仅内测！Claude藏模块查电脑，Gemini 4 Neon 2现身，GPT-6.3 Sol传泄露，Fable 5.5传闻，MAGI-2开放权重，一人5天造鬼灭电影",
-   "I'm Building an AI Desk Robot for Home Assistant",
-   "2026年度新聞「AI與科技」 晶片大戰白熱化與具身智慧元年 透視人工智慧與前沿科技震撼變局"
+   "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+   "腾讯发布新年全员信：所有核心业务站上 AI 前线，开启新一轮创业",
+   "印度拟出台本土电池储能设备相关规定，将允许使用进口电芯",
+   "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "SpaceX 计划建造月球通信网络",
+   "最高快 28%：开源 ANR 补齐超分与光线重建，画质性能叫板英伟达 DLSS",
+   "支付宝智能体落地多地公安办事场景 6 项实践获收录",
+   "中兴通讯在深圳成立幂加机器人公司，注册资本1.9亿",
+   "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
   ],
   "国内 · AI / 科技 热度激增": [
-   "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】"
+   "取代人类后，AI发明了高级AI，普通AI怎么办？"
   ]
  }
 }
