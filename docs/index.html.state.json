@@ -1,77 +1,76 @@
 {
- "updated": "12-31 14:01:48",
+ "updated": "01-01 14:34:34",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Ladybird is now available for Windows",
-   "Request Your Claude Data",
-   "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-   "How LLMs work, an intuitive and visual guide",
-   "NIST – Cryptographic Algorithm Transitions",
-   "RSS is the modern web at a more sensible pace",
-   "Shrooms.md – recreational drugs for your agent",
-   "Down the USB-C rabbit hole",
-   "We live in a poorly written sci-fi movie",
-   "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-   "Computer, Please",
-   "Vegetables are now half as nutritious than 60 years ago"
+   "Grok 5",
+   "River-1-Base: 2.66T-parameter open-weight model",
+   "Claude Sift Beacon Evidence",
+   "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "Ask HN: Good alternatives to Claude?",
+   "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "Open Problems in History",
+   "The Joy of Kintsugi",
+   "The $25B Eigenvector (2006) [pdf",
+   "Fil-C Forks",
+   "Keeping SSH keys off my laptop"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
    "DeadInternetStudios/wet-pixels",
-   "Spynovastaple/Lossless-Scaling-Desktop",
-   "anomalyco/bloodshot",
+   "destacalestari56/wan-motion-review",
+   "indahcajames65/wan-video-cost-comparison",
    "zhinea/tinydroid",
+   "NarYuki/Droidmony",
+   "Spynovastaple/Lossless-Scaling-Desktop",
    "andrew-babo/gflow4ai",
-   "xraymemory/shrooms.md",
-   "AffPapa/Kaban",
-   "context-dot-dev/blood-browser"
+   "everettjf/PocketNT"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务",
-   "材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年",
-   "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
-   "中坚科技旗下元思无界（金华）具身智能产业化项目启动",
-   "【视频】AI汽车新体验，具身智能SUV AIVA ME7 技术解码",
-   "人形机器人概念再度拉升，宁波东力、征和工业涨停",
-   "中国人形机器人产业加速发展 规模化生产成新挑战",
-   "吉利汽车开盘一度涨超3%，计划推出人形机器人EvaBot"
+   "特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录",
+   "水平直追国足！特斯拉第三代人形机器人会踢足球了：还能穿裆过人",
+   "哈工程人形机器人冰面列队踏冰起舞",
+   "公司的子公司人形机器人产品应用到哪些部位？东方电热回应",
+   "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？",
+   "上纬启元定下2027年目标：机器人海外收入占比超30%",
+   "【视频】特斯拉人形机器人又进化了",
+   "#特斯拉第三代人形机器人亮相# 看看看看，遇到洋人的机器人，这态度简直了"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
-   "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-   "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-   "Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue",
-   "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction"
+   "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "Cross-solver multibody modelling and verification with language-model agents",
+   "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+   "I-Init: IMU-Only Initialization for Learning Inertial Odometry"
   ],
-  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
-   "AI赋能产业升级，SEAI 2027广州国际数智装备与人工智能展览会将于6月举办",
-   "AI 越聪明越需要“学会刹车”，人工智能的安全边界在哪里？",
-   "中央广播电视总台发布2027年人工智能十大趋势",
-   "神思电子等成立芯智辰行科技公司，含AI及机器人业务",
-   "大模型双雄，暴跌"
+  "实验室动态（近 72 小时）": [
+   "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
   ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
-   "Medical journal NEJM AI makes AI checks a standard part of peer review",
-   "Claude’s office suite is a logical step toward workplace slopification",
-   "How to get the AI pop-ups in your Google Docs to go away",
-   "Quoting Helen Toner",
-   "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-   "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-   "Google’s Gemini AI code breach is being investigated by the FBI",
-   "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)"
+   "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+   "Quoting Ben Collins",
+   "2026’s biggest power play",
+   "AI is coming up with math that even experts find strange",
+   "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "unkernel",
+   "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "Claude made a biology problem more complicated than it needed to be, critics say"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
-   "腾讯发布新年全员信：所有核心业务站上 AI 前线，开启新一轮创业",
-   "印度拟出台本土电池储能设备相关规定，将允许使用进口电芯",
-   "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-   "SpaceX 计划建造月球通信网络",
-   "最高快 28%：开源 ANR 补齐超分与光线重建，画质性能叫板英伟达 DLSS",
-   "支付宝智能体落地多地公安办事场景 6 项实践获收录",
-   "中兴通讯在深圳成立幂加机器人公司，注册资本1.9亿",
-   "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地"
+   "美国再次批准太空数据中心项目",
+   "OpenAI 新增 55 篇数学手稿 涉多项世纪难题结论待验证",
+   "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+   "卫星图像展示厄尔尼诺的全球影响",
+   "这年头具身大模型的就业面，属实有点广了啊…",
+   "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+   "调侃对手后 OpenAI 被曝桌面端存本地代码上传问题",
+   "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+   "SpaceX 利用 Anthropic 蒸馏训练 Grok"
+  ],
+  "YouTube（近 24 小时发布 · 按 播放/小时）": [
+   "Google 被黑严重吗? Nvidia 做前沿AI模型! 老黄在下什么大棋?【美股分析】"
   ],
   "国内 · AI / 科技 热度激增": [
-   "取代人类后，AI发明了高级AI，普通AI怎么办？"
+   "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】"
   ]
  }
 }
