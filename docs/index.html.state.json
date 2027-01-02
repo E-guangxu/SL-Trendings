@@ -1,39 +1,39 @@
 {
- "updated": "01-01 14:34:34",
+ "updated": "01-02 13:52:51",
  "sections": {
   "Hacker News（海外科技圈 · 按 分/小时）": [
-   "Grok 5",
+   "Stewart Brand has died",
+   "TRELLIS.3",
+   "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "What if the bottleneck is software demand, not supply?",
+   "StarCraft Ghost Full Game Restored (Mostly)",
+   "Tell HN: Travis CI shutting down by July 2027",
+   "2026 in LLMs: The year of tools in a loop",
    "River-1-Base: 2.66T-parameter open-weight model",
-   "Claude Sift Beacon Evidence",
-   "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "Ask HN: Good alternatives to Claude?",
-   "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "Open Problems in History",
-   "The Joy of Kintsugi",
-   "The $25B Eigenvector (2006) [pdf",
-   "Fil-C Forks",
-   "Keeping SSH keys off my laptop"
+   "Ask HN: What career will you switch to when AI replaces developers?",
+   "Ask HN: What tools are you using to avoid AI lock in?",
+   "The frustrations of Show HN in the AI age",
+   "Newer Claude seems more willing to implement user tracking"
   ],
   "GitHub 热榜（近 7 天新项目 · 按 ★/天）": [
+   "Momentumicompact/Lossless-Scaling-Desktop",
    "DeadInternetStudios/wet-pixels",
-   "destacalestari56/wan-motion-review",
-   "indahcajames65/wan-video-cost-comparison",
    "zhinea/tinydroid",
+   "achimala/superdream",
+   "koalabrezo/ValEngine",
    "NarYuki/Droidmony",
-   "Spynovastaple/Lossless-Scaling-Desktop",
-   "andrew-babo/gflow4ai",
-   "everettjf/PocketNT"
+   "destacalestari56/wan-motion-review",
+   "yasirnoori/unslop-dashboard"
   ],
   "具身智能 · 人形机器人 > 动态（近 24 小时）": [
-   "特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录",
-   "水平直追国足！特斯拉第三代人形机器人会踢足球了：还能穿裆过人",
-   "哈工程人形机器人冰面列队踏冰起舞",
-   "公司的子公司人形机器人产品应用到哪些部位？东方电热回应",
-   "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？",
-   "上纬启元定下2027年目标：机器人海外收入占比超30%",
-   "【视频】特斯拉人形机器人又进化了",
-   "#特斯拉第三代人形机器人亮相# 看看看看，遇到洋人的机器人，这态度简直了"
+   "马斯克回应特斯拉第三代人形机器人",
+   "吉利拟建三大产业军团并推人形机器人EvaBot",
+   "12月机器人行业月报：宇树开源机器人技能库，蚂蚁灵波融资60亿元",
+   "2027具身估值，仍要看这四把尺？",
+   "小米发布新一代通用机器人基座模型",
+   "具身智能2027：热潮能否延续？",
+   "特斯拉发布Optimus Gen 3演示视频 自主完成多项任务",
+   "中国航海博物馆、华东师大、启元机器人共建全国首个具身智能创新联合体"
   ],
   "具身智能 · 人形机器人 > arXiv 机器人新论文（cs.RO）": [
    "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
@@ -44,33 +44,42 @@
   "实验室动态（近 72 小时）": [
    "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
   ],
+  "前沿资讯（近 24 小时） > 多源印证（多家同时报道）": [
+   "2027年大模型进化将达十倍速，肖然：人类要系好安全带|讲堂视频",
+   "应白宫“要求”，OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+   "韩国12月芯片出口暴增258.5%，创历史新高"
+  ],
   "前沿资讯（近 24 小时） > 海外媒体": [
-   "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
-   "Quoting Ben Collins",
-   "2026’s biggest power play",
-   "AI is coming up with math that even experts find strange",
-   "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-   "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
-   "unkernel",
-   "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "Claude made a biology problem more complicated than it needed to be, critics say"
+   "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
+   "2026 in LLMs: The year of tools in a loop",
+   "Plaud says a hacker may have accessed your private recordings and conversations",
+   "How to regain control of your feed if you’re sticking with social media",
+   "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "Physical AI’s big year came with warning signs of a possible slowdown",
+   "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+   "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
   ],
   "前沿资讯（近 24 小时） > 国内媒体": [
-   "美国再次批准太空数据中心项目",
-   "OpenAI 新增 55 篇数学手稿 涉多项世纪难题结论待验证",
-   "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-   "卫星图像展示厄尔尼诺的全球影响",
-   "这年头具身大模型的就业面，属实有点广了啊…",
-   "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
-   "调侃对手后 OpenAI 被曝桌面端存本地代码上传问题",
-   "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
-   "SpaceX 利用 Anthropic 蒸馏训练 Grok"
+   "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
+   "上海南港2026年国产储能柜出口量首破1000台",
+   "西湖大学与浙大联合提出 World2Code 让 Diffusion 成 LLM 事件发生器",
+   "2026 年可能是程序员停止手写代码的第一年",
+   "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+   "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+   "马斯克与 LeCun 达成共识：具身智能不可硬塞大模型",
+   "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型"
   ],
   "YouTube（近 24 小时发布 · 按 播放/小时）": [
-   "Google 被黑严重吗? Nvidia 做前沿AI模型! 老黄在下什么大棋?【美股分析】"
+   "AI日报：Grok 5 Beta 发布！直追Opus！谷歌Gemini Pro Next现身、Gemini 4 Neon 2揪Linux死锁！GLM-5.5露线索，SeedWorld 1.0 登场！",
+   "Claude桌面版被曝传聊天标题给Sift！还有第二个指纹模块？4招护住隐私",
+   "Grok 5 杀回第一梯队！22万卡11天训完，2.9万智能体建曼哈顿、火箭制导94.8%"
   ],
   "国内 · AI / 科技 热度激增": [
-   "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】"
+   "《猫咪代码详解》",
+   "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+   "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】"
   ]
  }
 }
